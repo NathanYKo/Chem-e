@@ -1,13 +1,13 @@
 # ChemE Internships, Co-ops & New Grad Roles
 
-_Updated 2026-12-03 · 272 roles · 96 company boards scraped_
+_Updated 2026-12-04 · 249 roles · 96 company boards scraped (1 unreachable this run)_
 
 **Fit:** 🧪 = title names a ChemE discipline (process, polymer, refining, bioprocess…) · ⚙️ = general engineering early-talent role at a chem-heavy employer (usually open to ChemE majors)
 
-**Jump to:** [Internships (160)](#internships) · [Co-ops (31)](#co-ops) · [New Grad / Early Career (81)](#new-grad)
+**Jump to:** [Internships (151)](#internships) · [Co-ops (29)](#co-ops) · [New Grad / Early Career (69)](#new-grad)
 
 <a id="internships"></a>
-## 🎓 Internships (160)
+## 🎓 Internships (151)
 
 <table>
 <thead>
@@ -20,6 +20,48 @@ _Updated 2026-12-03 · 272 roles · 96 company boards scraped_
 </tr>
 </thead>
 <tbody>
+<tr>
+<td valign="top"><strong>Bloom Energy</strong></td>
+<td valign="top">⚙️ Manufacturing Engineering Intern</td>
+<td valign="top">Newark, Delaware</td>
+<td valign="top" align="center"><a href="https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Newark-Delaware/Manufacturing-Engineering-Intern_JR-25789">Apply</a></td>
+<td valign="top" align="center">Dec 4</td>
+</tr>
+<tr>
+<td valign="top"><strong>GE Vernova</strong></td>
+<td valign="top">⚙️ Americas Aero Services Operations Intern</td>
+<td valign="top">Houston</td>
+<td valign="top" align="center"><a href="https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Houston/Americas-Aero-Services-Operations-Intern_R5056838-2">Apply</a></td>
+<td valign="top" align="center">Dec 4</td>
+</tr>
+<tr>
+<td valign="top"><strong>GlobalFoundries</strong></td>
+<td valign="top">⚙️ Advanced Manufacturing Engineering Intern, Fab Capability &amp; Readiness (Summer 2027)</td>
+<td valign="top">USA - New York - Malta</td>
+<td valign="top" align="center"><a href="https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Advanced-Manufacturing-Engineering-Intern--Process---Equipment--Summer-2027-_JR-2604597">Apply</a></td>
+<td valign="top" align="center">Dec 4</td>
+</tr>
+<tr>
+<td valign="top">↳</td>
+<td valign="top">🧪 Silicon Photonics Process Integration Engineering Intern (Summer 2027)</td>
+<td valign="top">USA - New York - Malta</td>
+<td valign="top" align="center"><a href="https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Silicon-Photonics-Process-Integration-Engineering-Intern--Summer-2027-_JR-2605135">Apply</a></td>
+<td valign="top" align="center">Dec 4</td>
+</tr>
+<tr>
+<td valign="top"><strong>IFF</strong></td>
+<td valign="top">🧪 Intern Plant Engineering</td>
+<td valign="top">Madison, WI, USA</td>
+<td valign="top" align="center"><a href="https://iff.wd5.myworkdayjobs.com/IFF_Careers/job/Madison-WI-USA/Intern-Plant-Engineering_R24126">Apply</a></td>
+<td valign="top" align="center">Dec 4</td>
+</tr>
+<tr>
+<td valign="top"><strong>X-energy</strong></td>
+<td valign="top">⚙️ Systems Engineering Intern</td>
+<td valign="top">Rockville, MD</td>
+<td valign="top" align="center"><a href="https://xenergy.wd5.myworkdayjobs.com/X-energyUS/job/Rockville-MD/Systems-Engineering-Intern_R101486-1">Apply</a></td>
+<td valign="top" align="center">Dec 4</td>
+</tr>
 <tr>
 <td valign="top"><strong>ASML</strong></td>
 <td valign="top">🧪 Internship - Optical Engineering, Non Product Metrology</td>
@@ -50,7 +92,7 @@ _Updated 2026-12-03 · 272 roles · 96 company boards scraped_
 </tr>
 <tr>
 <td valign="top">↳</td>
-<td valign="top">⚙️ HSE Engineering Intern Bachelor&#39;s</td>
+<td valign="top">⚙️ HSE Engineering Intern Bachelor&#39;s (Northford CT)</td>
 <td valign="top">Northford, CT, United States</td>
 <td valign="top" align="center"><a href="https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161022">Apply</a></td>
 <td valign="top" align="center">Dec 3</td>
@@ -60,6 +102,13 @@ _Updated 2026-12-03 · 272 roles · 96 company boards scraped_
 <td valign="top">⚙️ Internship Field Service Engineer</td>
 <td valign="top">Boise, ID</td>
 <td valign="top" align="center"><a href="https://kla.wd1.myworkdayjobs.com/Search/job/Boise-ID/Internship-Field-Service-Engineer_2643705">Apply</a></td>
+<td valign="top" align="center">Dec 3</td>
+</tr>
+<tr>
+<td valign="top"><strong>Skyworks Solutions</strong></td>
+<td valign="top">⚙️ Test Engineering Intern</td>
+<td valign="top">Richardson, United States</td>
+<td valign="top" align="center"><a href="https://careers.skyworksinc.com/job/Richardson-Test-Engineering-Intern-TX-75080/1447897100/">Apply</a></td>
 <td valign="top" align="center">Dec 3</td>
 </tr>
 <tr>
@@ -109,13 +158,6 @@ _Updated 2026-12-03 · 272 roles · 96 company boards scraped_
 <td valign="top">⚙️ Internship - Applications Engineer</td>
 <td valign="top">San Jose, CA</td>
 <td valign="top" align="center"><a href="https://jobs.infineon.com/careers/job/563808971891932">Apply</a></td>
-<td valign="top" align="center">Dec 2</td>
-</tr>
-<tr>
-<td valign="top"><strong>KLA</strong></td>
-<td valign="top">⚙️ Product Development Engineer Intern</td>
-<td valign="top">Milpitas, CA</td>
-<td valign="top" align="center"><a href="https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Product-Development-Engineer-Intern_2643570-1">Apply</a></td>
 <td valign="top" align="center">Dec 2</td>
 </tr>
 <tr>
@@ -218,6 +260,13 @@ _Updated 2026-12-03 · 272 roles · 96 company boards scraped_
 </tr>
 <tr>
 <td valign="top">↳</td>
+<td valign="top">🧪 Device and Process Development Intern</td>
+<td valign="top">Richardson, United States</td>
+<td valign="top" align="center"><a href="https://careers.skyworksinc.com/job/Richardson-Device-and-Process-Development-Intern-TX-75080/1445097000/">Apply</a></td>
+<td valign="top" align="center">Nov 27</td>
+</tr>
+<tr>
+<td valign="top">↳</td>
 <td valign="top">⚙️ Manufacturing Quality Engineer Intern</td>
 <td valign="top">Richardson, United States</td>
 <td valign="top" align="center"><a href="https://careers.skyworksinc.com/job/Richardson-Manufacturing-Quality-Engineer-Intern-TX-75080/1445093800/">Apply</a></td>
@@ -253,23 +302,9 @@ _Updated 2026-12-03 · 272 roles · 96 company boards scraped_
 </tr>
 <tr>
 <td valign="top">↳</td>
-<td valign="top">🧪 Device and Process Development Intern</td>
-<td valign="top">Richardson, United States</td>
-<td valign="top" align="center"><a href="https://careers.skyworksinc.com/job/Richardson-Device-and-Process-Development-Intern-TX-75080/1444550000/">Apply</a></td>
-<td valign="top" align="center">Nov 26</td>
-</tr>
-<tr>
-<td valign="top">↳</td>
 <td valign="top">⚙️ Digital Systems Engineering Intern</td>
 <td valign="top">Greensboro, United States</td>
 <td valign="top" align="center"><a href="https://careers.skyworksinc.com/job/Greensboro-Digital-Systems-Engineering-Intern-NC-27409/1444656500/">Apply</a></td>
-<td valign="top" align="center">Nov 26</td>
-</tr>
-<tr>
-<td valign="top">↳</td>
-<td valign="top">⚙️ Product Engineering Intern</td>
-<td valign="top">Greensboro, United States</td>
-<td valign="top" align="center"><a href="https://careers.skyworksinc.com/job/Greensboro-Product-Engineering-Intern-NC-27409/1444661300/">Apply</a></td>
 <td valign="top" align="center">Nov 26</td>
 </tr>
 <tr>
@@ -281,16 +316,9 @@ _Updated 2026-12-03 · 272 roles · 96 company boards scraped_
 </tr>
 <tr>
 <td valign="top">↳</td>
-<td valign="top">⚙️ RFIC Design Engineering Intern</td>
+<td valign="top">⚙️ Product Engineering Intern</td>
 <td valign="top">Greensboro, United States</td>
-<td valign="top" align="center"><a href="https://careers.skyworksinc.com/job/Greensboro-RFIC-Design-Engineering-Intern-NC-27409/1444614500/">Apply</a></td>
-<td valign="top" align="center">Nov 26</td>
-</tr>
-<tr>
-<td valign="top">↳</td>
-<td valign="top">⚙️ Test Engineering Intern</td>
-<td valign="top">Greensboro, United States</td>
-<td valign="top" align="center"><a href="https://careers.skyworksinc.com/job/Greensboro-Test-Engineering-Intern-NC-27409/1444545600/">Apply</a></td>
+<td valign="top" align="center"><a href="https://careers.skyworksinc.com/job/Greensboro-Product-Engineering-Intern-NC-27409/1444661300/">Apply</a></td>
 <td valign="top" align="center">Nov 26</td>
 </tr>
 <tr>
@@ -312,6 +340,13 @@ _Updated 2026-12-03 · 272 roles · 96 company boards scraped_
 <td valign="top">🧪 Equipment Engineering Intern</td>
 <td valign="top">Fremont, California</td>
 <td valign="top" align="center"><a href="https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/Equipment-Engineering-Intern_JR-25645-1">Apply</a></td>
+<td valign="top" align="center">Nov 25</td>
+</tr>
+<tr>
+<td valign="top">↳</td>
+<td valign="top">⚙️ Manufacturing Engineer Interns – Tool Installation &amp; Equipment Ramp</td>
+<td valign="top">Fremont, California</td>
+<td valign="top" align="center"><a href="https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/Manufacturing-Engineer-Interns---Tool-Installation---Equipment-Ramp_JR-25381">Apply</a></td>
 <td valign="top" align="center">Nov 25</td>
 </tr>
 <tr>
@@ -407,9 +442,23 @@ _Updated 2026-12-03 · 272 roles · 96 company boards scraped_
 </tr>
 <tr>
 <td valign="top">↳</td>
+<td valign="top">⚙️ RFIC Design Engineering Intern</td>
+<td valign="top">Greensboro, United States</td>
+<td valign="top" align="center"><a href="https://careers.skyworksinc.com/job/Greensboro-RFIC-Design-Engineering-Intern-NC-27409/1444072800/">Apply</a></td>
+<td valign="top" align="center">Nov 25</td>
+</tr>
+<tr>
+<td valign="top">↳</td>
 <td valign="top">⚙️ SAW R&amp;D Intern</td>
 <td valign="top">Apopka, United States</td>
 <td valign="top" align="center"><a href="https://careers.skyworksinc.com/job/Apopka-SAW-R&amp;D-Intern-FL-32703/1444203700/">Apply</a></td>
+<td valign="top" align="center">Nov 25</td>
+</tr>
+<tr>
+<td valign="top">↳</td>
+<td valign="top">⚙️ Test Engineering Intern</td>
+<td valign="top">Greensboro, United States</td>
+<td valign="top" align="center"><a href="https://careers.skyworksinc.com/job/Greensboro-Test-Engineering-Intern-NC-27409/1444325300/">Apply</a></td>
 <td valign="top" align="center">Nov 25</td>
 </tr>
 <tr>
@@ -459,13 +508,6 @@ _Updated 2026-12-03 · 272 roles · 96 company boards scraped_
 <td valign="top">⚙️ Internship - Diagnostics Engineer</td>
 <td valign="top">Hillsboro, OR, USA</td>
 <td valign="top" align="center"><a href="https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Hillsboro-OR-USA/Internship---Diagnostics-Engineer_J-00358468">Apply</a></td>
-<td valign="top" align="center">Nov 24</td>
-</tr>
-<tr>
-<td valign="top"><strong>Analog Devices</strong></td>
-<td valign="top">⚙️ Robot Learning Engineer Intern</td>
-<td valign="top">US, CA, San Jose, Rio Robles</td>
-<td valign="top" align="center"><a href="https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/Robot-Learning-Engineer-Intern_R269543">Apply</a></td>
 <td valign="top" align="center">Nov 24</td>
 </tr>
 <tr>
@@ -540,13 +582,6 @@ _Updated 2026-12-03 · 272 roles · 96 company boards scraped_
 </tr>
 <tr>
 <td valign="top"><strong>ASML</strong></td>
-<td valign="top">⚙️ Internship - Learning Operations &amp; Continuous Improvement Intern</td>
-<td valign="top">Chandler, AZ, USA</td>
-<td valign="top" align="center"><a href="https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Chandler-AZ-USA/Internship---Learning-Operations---Continuous-Improvement-Intern_J-00357560">Apply</a></td>
-<td valign="top" align="center">Nov 21</td>
-</tr>
-<tr>
-<td valign="top">↳</td>
 <td valign="top">⚙️ Internship-Field Service Engineer</td>
 <td valign="top">Hillsboro, OR, USA</td>
 <td valign="top" align="center"><a href="https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Hillsboro-OR-USA/Internship-Field-Service-Engineer_J-00355817">Apply</a></td>
@@ -564,6 +599,13 @@ _Updated 2026-12-03 · 272 roles · 96 company boards scraped_
 <td valign="top">⚙️ Contamination Free Manufacturing (CFM) Intern (Summer 2027)</td>
 <td valign="top">USA - Vermont - Essex Junction</td>
 <td valign="top" align="center"><a href="https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/Contamination-Free-Manufacturing--CFM--Intern--Summer-2027-_JR-2604644">Apply</a></td>
+<td valign="top" align="center">Nov 21</td>
+</tr>
+<tr>
+<td valign="top">↳</td>
+<td valign="top">⚙️ Device Engineering Intern, Silicon Photonics (Summer 2027)</td>
+<td valign="top">USA - New York - Malta</td>
+<td valign="top" align="center"><a href="https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Device-Engineering-Intern--Silicon-Photonics--Summer-2027-_JR-2604263">Apply</a></td>
 <td valign="top" align="center">Nov 21</td>
 </tr>
 <tr>
@@ -595,27 +637,6 @@ _Updated 2026-12-03 · 272 roles · 96 company boards scraped_
 <td valign="top" align="center">Nov 20</td>
 </tr>
 <tr>
-<td valign="top"><strong>Marvell Technology</strong></td>
-<td valign="top">⚙️ Intern, Test Engineering</td>
-<td valign="top">Hsinchu City</td>
-<td valign="top" align="center"><a href="https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hsinchu-City/Intern--Test-Engineering_2603828">Apply</a></td>
-<td valign="top" align="center">Nov 20</td>
-</tr>
-<tr>
-<td valign="top">↳</td>
-<td valign="top">⚙️ Product Quality Engineer Intern</td>
-<td valign="top">Hsinchu City</td>
-<td valign="top" align="center"><a href="https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hsinchu-City/Product-Quality-Engineer-Intern_2604438">Apply</a></td>
-<td valign="top" align="center">Nov 20</td>
-</tr>
-<tr>
-<td valign="top">↳</td>
-<td valign="top">⚙️ Reliability Intern</td>
-<td valign="top">Hsinchu City</td>
-<td valign="top" align="center"><a href="https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hsinchu-City/Reliability-Intern_2604618">Apply</a></td>
-<td valign="top" align="center">Nov 20</td>
-</tr>
-<tr>
 <td valign="top"><strong>ASML</strong></td>
 <td valign="top">⚙️ Internship - Engineer</td>
 <td valign="top">Wilton, CT, USA</td>
@@ -623,38 +644,10 @@ _Updated 2026-12-03 · 272 roles · 96 company boards scraped_
 <td valign="top" align="center">Nov 19</td>
 </tr>
 <tr>
-<td valign="top"><strong>Analog Devices</strong></td>
-<td valign="top">⚙️ Digital Design Engineering Intern - Summer 2027</td>
-<td valign="top">US, TX, Austin, Plaza on the Lake</td>
-<td valign="top" align="center"><a href="https://analogdevices.wd1.myworkdayjobs.com/External/job/US-TX-Austin-Plaza-on-the-Lake/Digital-Design-Engineering-Intern---Summer-2027_R268548">Apply</a></td>
-<td valign="top" align="center">Nov 19</td>
-</tr>
-<tr>
-<td valign="top">↳</td>
-<td valign="top">🧪 Equipment Engineering Intern</td>
-<td valign="top">US, MA, Wilmington</td>
-<td valign="top" align="center"><a href="https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Equipment-Engineering-Intern_R269551">Apply</a></td>
-<td valign="top" align="center">Nov 19</td>
-</tr>
-<tr>
-<td valign="top">↳</td>
-<td valign="top">⚙️ Process Sustaining Engineering Intern</td>
-<td valign="top">2 Locations</td>
-<td valign="top" align="center"><a href="https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Chelmsford-Alpha/Process-Sustaining-Engineering-Intern_R269554-1">Apply</a></td>
-<td valign="top" align="center">Nov 19</td>
-</tr>
-<tr>
 <td valign="top"><strong>Bloom Energy</strong></td>
 <td valign="top">⚙️ Energy Transition Solutions Intern</td>
 <td valign="top">San Jose, California</td>
-<td valign="top" align="center"><a href="https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Energy-Transition-Solutions-Intern_JR-25456">Apply</a></td>
-<td valign="top" align="center">Nov 19</td>
-</tr>
-<tr>
-<td valign="top">↳</td>
-<td valign="top">⚙️ Manufacturing Engineer Interns – Tool Installation &amp; Equipment Ramp</td>
-<td valign="top">Fremont, California</td>
-<td valign="top" align="center"><a href="https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/Manufacturing-Engineer-Interns---Tool-Installation---Equipment-Ramp_JR-25383">Apply</a></td>
+<td valign="top" align="center"><a href="https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Energy-Transition-Solutions-Intern_JR-25409">Apply</a></td>
 <td valign="top" align="center">Nov 19</td>
 </tr>
 <tr>
@@ -686,20 +679,6 @@ _Updated 2026-12-03 · 272 roles · 96 company boards scraped_
 <td valign="top" align="center">Nov 19</td>
 </tr>
 <tr>
-<td valign="top"><strong>Analog Devices</strong></td>
-<td valign="top">⚙️ Analog Design Engineering Intern - Summer 2027</td>
-<td valign="top">US, TX, Dallas, Tollway</td>
-<td valign="top" align="center"><a href="https://analogdevices.wd1.myworkdayjobs.com/External/job/US-TX-Dallas-Tollway/Analog-Design-Engineering-Intern---Summer-2027_R268074">Apply</a></td>
-<td valign="top" align="center">Nov 18</td>
-</tr>
-<tr>
-<td valign="top">↳</td>
-<td valign="top">⚙️ Research Science Engineering Intern - Summer 2027</td>
-<td valign="top">US, MA, Wilmington</td>
-<td valign="top" align="center"><a href="https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Research-Science-Engineering-Intern---Summer-2027_R268072">Apply</a></td>
-<td valign="top" align="center">Nov 18</td>
-</tr>
-<tr>
 <td valign="top"><strong>GlobalFoundries</strong></td>
 <td valign="top">⚙️ Advanced Manufacturing Engineering Intern (May-Dec 2027)</td>
 <td valign="top">SGP - Woodlands</td>
@@ -718,6 +697,13 @@ _Updated 2026-12-03 · 272 roles · 96 company boards scraped_
 <td valign="top">🧪 Internship - Production Engineering</td>
 <td valign="top">Samut Prakan</td>
 <td valign="top" align="center"><a href="https://jobs.infineon.com/careers/job/563808972056856">Apply</a></td>
+<td valign="top" align="center">Nov 18</td>
+</tr>
+<tr>
+<td valign="top"><strong>Micron</strong></td>
+<td valign="top">🧪 Intern - Process Integration, Advanced Packaging</td>
+<td valign="top">Boise, ID - Main Site</td>
+<td valign="top" align="center"><a href="https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Process-Integration--Advanced-Packaging_JR115380">Apply</a></td>
 <td valign="top" align="center">Nov 18</td>
 </tr>
 <tr>
@@ -770,24 +756,10 @@ _Updated 2026-12-03 · 272 roles · 96 company boards scraped_
 <td valign="top" align="center">Nov 17</td>
 </tr>
 <tr>
-<td valign="top"><strong>GE Vernova</strong></td>
-<td valign="top">⚙️ GE Vernova Gas Power Engineering - Fall 2027 Intern</td>
-<td valign="top">3 Locations</td>
-<td valign="top" align="center"><a href="https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Greenville/GE-Vernova-Gas-Power-Engineering---Fall-2027-Intern_R5052774-2">Apply</a></td>
-<td valign="top" align="center">Nov 17</td>
-</tr>
-<tr>
 <td valign="top"><strong>Infineon Technologies</strong></td>
 <td valign="top">🧪 Internship - Assembly Unit Process Engineer</td>
 <td valign="top">Samut Prakan</td>
 <td valign="top" align="center"><a href="https://jobs.infineon.com/careers/job/563808971974065">Apply</a></td>
-<td valign="top" align="center">Nov 17</td>
-</tr>
-<tr>
-<td valign="top"><strong>Marvell Technology</strong></td>
-<td valign="top">⚙️ Intern, Application Engineer</td>
-<td valign="top">Kanagawa</td>
-<td valign="top" align="center"><a href="https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Kanagawa/Intern--Application-Engineer_2604625">Apply</a></td>
 <td valign="top" align="center">Nov 17</td>
 </tr>
 <tr>
@@ -1060,21 +1032,7 @@ _Updated 2026-12-03 · 272 roles · 96 company boards scraped_
 <td valign="top"><strong>GlobalFoundries</strong></td>
 <td valign="top">⚙️ Advanced Manufacturing Engineering Intern (Mar-Aug 2027)</td>
 <td valign="top">SGP - Woodlands</td>
-<td valign="top" align="center"><a href="https://globalfoundries.wd1.myworkdayjobs.com/External/job/SGP---Woodlands/Advanced-Manufacturing-Engineering-Intern--Mar-Aug-2027-_JR-2603762-1">Apply</a></td>
-<td valign="top" align="center">Nov 7</td>
-</tr>
-<tr>
-<td valign="top">↳</td>
-<td valign="top">⚙️ Device Engineering Intern, Silicon Photonics (Summer 2027)</td>
-<td valign="top">USA - New York - Malta</td>
-<td valign="top" align="center"><a href="https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Device-Engineering-Intern--Silicon-Photonics--Summer-2027-_JR-2604264">Apply</a></td>
-<td valign="top" align="center">Nov 7</td>
-</tr>
-<tr>
-<td valign="top">↳</td>
-<td valign="top">🧪 Silicon Photonics Process Integration Intern (Summer 2027)</td>
-<td valign="top">USA - New York - Malta</td>
-<td valign="top" align="center"><a href="https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Silicon-Photonics-Process-Integration-Intern--Summer-2027-_JR-2604266">Apply</a></td>
+<td valign="top" align="center"><a href="https://globalfoundries.wd1.myworkdayjobs.com/External/job/SGP---Woodlands/Advanced-Manufacturing-Engineering-Intern--Mar-Aug-2027-_JR-2603846">Apply</a></td>
 <td valign="top" align="center">Nov 7</td>
 </tr>
 <tr>
@@ -1088,7 +1046,7 @@ _Updated 2026-12-03 · 272 roles · 96 company boards scraped_
 <td valign="top"><strong>Lumentum</strong></td>
 <td valign="top">⚙️ Internship - Field Application Engineer</td>
 <td valign="top">USA - CA - San Jose (Ridder)</td>
-<td valign="top" align="center"><a href="https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---CA---San-Jose-Ridder/Internship---Field-Application-Engineer_20261646">Apply</a></td>
+<td valign="top" align="center"><a href="https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---CA---San-Jose-Ridder/Internship---Field-Application-Engineer_20261644">Apply</a></td>
 <td valign="top" align="center">Nov 6</td>
 </tr>
 <tr>
@@ -1113,38 +1071,17 @@ _Updated 2026-12-03 · 272 roles · 96 company boards scraped_
 <td valign="top" align="center">Nov 5</td>
 </tr>
 <tr>
-<td valign="top"><strong>Micron</strong></td>
-<td valign="top">🧪 Intern - Process Integration, Advanced Packaging</td>
-<td valign="top">Boise, ID - Main Site</td>
-<td valign="top" align="center"><a href="https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Process-Integration--Advanced-Packaging_JR115379">Apply</a></td>
-<td valign="top" align="center">Nov 4</td>
-</tr>
-<tr>
-<td valign="top"><strong>Skyworks Solutions</strong></td>
-<td valign="top">⚙️ Test Engineering Intern</td>
-<td valign="top">Richardson, United States</td>
-<td valign="top" align="center"><a href="https://careers.skyworksinc.com/job/Richardson-Test-Engineering-Intern-TX-75080/1447897100/">Apply</a></td>
-<td valign="top" align="center">Nov 4</td>
-</tr>
-<tr>
 <td valign="top"><strong>Wolfspeed</strong></td>
 <td valign="top">🧪 Thin Films Engineering Intern</td>
 <td valign="top">Marcy, New York</td>
 <td valign="top" align="center"><a href="https://cree.wd108.myworkdayjobs.com/EXT/job/Marcy-New-York/Thin-Films-Engineering-Intern_26-1009">Apply</a></td>
 <td valign="top" align="center">Nov 4</td>
 </tr>
-<tr>
-<td valign="top"><strong>Commonwealth Fusion Systems</strong></td>
-<td valign="top">⚙️ Intern - R&amp;D Multiphysics Simulation Intern - Spring or Summer 2027</td>
-<td valign="top">Somerville, MA</td>
-<td valign="top" align="center"><a href="https://jobs.lever.co/cfsenergy/deff5f97-d48c-45fe-800b-55cc0f359568">Apply</a></td>
-<td valign="top" align="center">Nov 3</td>
-</tr>
 </tbody>
 </table>
 
 <a id="co-ops"></a>
-## 🔁 Co-ops (31)
+## 🔁 Co-ops (29)
 
 <table>
 <thead>
@@ -1158,6 +1095,13 @@ _Updated 2026-12-03 · 272 roles · 96 company boards scraped_
 </thead>
 <tbody>
 <tr>
+<td valign="top"><strong>Entegris</strong></td>
+<td valign="top">🧪 Procurement Solutions – Process Development Co-Op</td>
+<td valign="top">Round Rock, TX</td>
+<td valign="top" align="center"><a href="https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Round-Rock-TX/Procurement-Solutions---Process-Development-Co-Op_REQ-14456">Apply</a></td>
+<td valign="top" align="center">Dec 4</td>
+</tr>
+<tr>
 <td valign="top"><strong>Dow</strong></td>
 <td valign="top">⚙️ 2026-2027 U.S. Operations Intern/Co-op – Fall Posting</td>
 <td valign="top">32 Locations</td>
@@ -1169,6 +1113,13 @@ _Updated 2026-12-03 · 272 roles · 96 company boards scraped_
 <td valign="top">⚙️ Local College Co-op: Infrastructure Mapping &amp; Data Quality (Michigan Operations)</td>
 <td valign="top">Midland (MI, USA)</td>
 <td valign="top" align="center"><a href="https://dow.wd1.myworkdayjobs.com/ExternalCareers/job/Midland-MI-USA/Local-College-Co-op--Infrastructure-Mapping---Data-Quality--Michigan-Operations-_R2069169">Apply</a></td>
+<td valign="top" align="center">Dec 3</td>
+</tr>
+<tr>
+<td valign="top"><strong>Honeywell</strong></td>
+<td valign="top">⚙️ Solution Development Engineer Co-Op (Atlanta, GA)</td>
+<td valign="top">Atlanta, GA, United States</td>
+<td valign="top" align="center"><a href="https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/158532">Apply</a></td>
 <td valign="top" align="center">Dec 3</td>
 </tr>
 <tr>
@@ -1242,6 +1193,13 @@ _Updated 2026-12-03 · 272 roles · 96 company boards scraped_
 <td valign="top" align="center">Nov 23</td>
 </tr>
 <tr>
+<td valign="top">↳</td>
+<td valign="top">⚙️ Product Engineering Summer/Fall Co-Op (June-Dec&#39;27)</td>
+<td valign="top">Irvine, CA, United States</td>
+<td valign="top" align="center"><a href="https://careers.skyworksinc.com/job/Irvine-Product-Engineering-SummerFall-Co-Op-%28June-Dec&#39;27%29-CA-92617/1453124300/">Apply</a></td>
+<td valign="top" align="center">Nov 23</td>
+</tr>
+<tr>
 <td valign="top"><strong>Entegris</strong></td>
 <td valign="top">⚙️ Operations Co-Op</td>
 <td valign="top">Hillsboro, OR</td>
@@ -1268,13 +1226,6 @@ _Updated 2026-12-03 · 272 roles · 96 company boards scraped_
 <td valign="top">Irvine, CA, United States</td>
 <td valign="top" align="center"><a href="https://careers.skyworksinc.com/job/Irvine-Product-Engineering-WinterSpring-Co-Op-%28Jan-June-&#39;27%29-CA-92617/1452146800/">Apply</a></td>
 <td valign="top" align="center">Nov 19</td>
-</tr>
-<tr>
-<td valign="top">↳</td>
-<td valign="top">⚙️ Product Engineering Summer/Fall Co-Op (June - Dec &#39;27)</td>
-<td valign="top">Irvine, CA, United States</td>
-<td valign="top" align="center"><a href="https://careers.skyworksinc.com/job/Irvine-Product-Engineering-SummerFall-Co-Op-%28June-Dec-&#39;27%29-CA-92617/1451742400/">Apply</a></td>
-<td valign="top" align="center">Nov 18</td>
 </tr>
 <tr>
 <td valign="top">↳</td>
@@ -1326,20 +1277,6 @@ _Updated 2026-12-03 · 272 roles · 96 company boards scraped_
 <td valign="top" align="center">Nov 11</td>
 </tr>
 <tr>
-<td valign="top"><strong>Entegris</strong></td>
-<td valign="top">🧪 Controls Engineering Co-Op</td>
-<td valign="top">Austin, TX</td>
-<td valign="top" align="center"><a href="https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Austin-TX/Controls-Engineering-Co-Op_REQ-14460">Apply</a></td>
-<td valign="top" align="center">Nov 11</td>
-</tr>
-<tr>
-<td valign="top"><strong>Sherwin-Williams</strong></td>
-<td valign="top">⚙️ 2027 R&amp;D Product Engineering Co-Op</td>
-<td valign="top">Brecksville, OH, United States</td>
-<td valign="top" align="center"><a href="https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2629003">Apply</a></td>
-<td valign="top" align="center">Nov 11</td>
-</tr>
-<tr>
 <td valign="top"><strong>Skyworks Solutions</strong></td>
 <td valign="top">⚙️ Product/Test Engineering Co-Op (Jan-June 2027)</td>
 <td valign="top">Milpitas, CA, United States</td>
@@ -1360,25 +1297,11 @@ _Updated 2026-12-03 · 272 roles · 96 company boards scraped_
 <td valign="top" align="center"><a href="https://careers.skyworksinc.com/job/Newbury-Park-ManufacturingSupplier-Quality-WinterSpring-Co-Op-%28Jan-June-&#39;27%29-CA-91320/1428729600/">Apply</a></td>
 <td valign="top" align="center">Nov 7</td>
 </tr>
-<tr>
-<td valign="top"><strong>Analog Devices</strong></td>
-<td valign="top">🧪 Equipment Engineering Co-Op GFU (May-Dec)</td>
-<td valign="top">US, OR, Beaverton</td>
-<td valign="top" align="center"><a href="https://analogdevices.wd1.myworkdayjobs.com/External/job/US-OR-Beaverton/Equipment-Engineering-Co-Op-GFU--May-Dec-_R268545">Apply</a></td>
-<td valign="top" align="center">Nov 6</td>
-</tr>
-<tr>
-<td valign="top"><strong>Applied Materials</strong></td>
-<td valign="top">🧪 Metrology Engineer Co-op/Intern - Undergraduate (Winter/Spring 2027)</td>
-<td valign="top">Tempe,AZ</td>
-<td valign="top" align="center"><a href="https://amat.wd1.myworkdayjobs.com/External/job/TempeAZ/Metrology-Engineer-Co-op-Intern---Undergraduate--Winter-Spring-2027-_R2632419">Apply</a></td>
-<td valign="top" align="center">Nov 6</td>
-</tr>
 </tbody>
 </table>
 
 <a id="new-grad"></a>
-## 🚀 New Grad / Early Career (81)
+## 🚀 New Grad / Early Career (69)
 
 <table>
 <thead>
@@ -1392,11 +1315,81 @@ _Updated 2026-12-03 · 272 roles · 96 company boards scraped_
 </thead>
 <tbody>
 <tr>
-<td valign="top"><strong>Analog Devices</strong></td>
-<td valign="top">🧪 Associate Engineer, Defect Reduction &amp; Yield Enhancement</td>
-<td valign="top">US, WA, Camas</td>
-<td valign="top" align="center"><a href="https://analogdevices.wd1.myworkdayjobs.com/External/job/US-WA-Camas/Engineer--Defect-Reduction---Yield-Enhancement_R264914">Apply</a></td>
-<td valign="top" align="center">Dec 3</td>
+<td valign="top"><strong>Applied Materials</strong></td>
+<td valign="top">⚙️ Application Engineer-Guangzhou/Chengdu/Wuxi/Wuhan-Y2027 Graduate</td>
+<td valign="top">4 Locations</td>
+<td valign="top" align="center"><a href="https://amat.wd1.myworkdayjobs.com/External/job/GuangzhouCHN/Application-Engineer-Guangzhou-Chengdu-Wuxi-Wuhan-Y2027-Graduate_R2629206">Apply</a></td>
+<td valign="top" align="center">Dec 4</td>
+</tr>
+<tr>
+<td valign="top">↳</td>
+<td valign="top">⚙️ Applied Early Career - Installation Team Field Service Engineer</td>
+<td valign="top">3 Locations</td>
+<td valign="top" align="center"><a href="https://amat.wd1.myworkdayjobs.com/External/job/BoiseID/Applied-Early-Career---Installation-Team-Field-Service-Engineer_R2622705">Apply</a></td>
+<td valign="top" align="center">Dec 4</td>
+</tr>
+<tr>
+<td valign="top">↳</td>
+<td valign="top">⚙️ Applied Early Career Program - Field Service Engineer</td>
+<td valign="top">7 Locations</td>
+<td valign="top" align="center"><a href="https://amat.wd1.myworkdayjobs.com/External/job/PhoenixAZ/Applied-Early-Career-Program---Field-Service-Engineer_R2617841">Apply</a></td>
+<td valign="top" align="center">Dec 4</td>
+</tr>
+<tr>
+<td valign="top">↳</td>
+<td valign="top">🧪 Process Engineer New College Grad - BS/MS Degree (Santa Clara, CA)</td>
+<td valign="top">Santa Clara,CA</td>
+<td valign="top" align="center"><a href="https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Process-Engineer-New-College-Grad---BS-MS-Degree--Santa-Clara--CA-_R2627687-1">Apply</a></td>
+<td valign="top" align="center">Dec 4</td>
+</tr>
+<tr>
+<td valign="top">↳</td>
+<td valign="top">⚙️ Summer 2027 Field Service Engineer - New College Graduate Rotational Program - Bachelor&#39;s Degree (Multiple Locations)</td>
+<td valign="top">5 Locations</td>
+<td valign="top" align="center"><a href="https://amat.wd1.myworkdayjobs.com/External/job/BoiseID/Summer-2027-Field-Service-Engineer---New-College-Graduate-Rotational-Program---Bachelor-s-Degree--Multiple-Locations-_R2624412">Apply</a></td>
+<td valign="top" align="center">Dec 4</td>
+</tr>
+<tr>
+<td valign="top"><strong>Cargill</strong></td>
+<td valign="top">⚙️ Associate Engineer</td>
+<td valign="top">Sidney, Ohio, United States</td>
+<td valign="top" align="center"><a href="https://jobs.cargill.com/job/Sidney-Associate-Engineer-Ohio-45365/1371003557/">Apply</a></td>
+<td valign="top" align="center">Dec 4</td>
+</tr>
+<tr>
+<td valign="top"><strong>GlobalFoundries</strong></td>
+<td valign="top">🧪 Yield and Characterization Engineer (2027 New College Graduate)</td>
+<td valign="top">USA - Vermont - Essex Junction</td>
+<td valign="top" align="center"><a href="https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/Electrical-Test-Engineer--Wafer-Test--2027-New-College-Graduate-_JR-2604747">Apply</a></td>
+<td valign="top" align="center">Dec 4</td>
+</tr>
+<tr>
+<td valign="top"><strong>Infineon Technologies</strong></td>
+<td valign="top">🧪 Graduate - Quality Control Engineer</td>
+<td valign="top">Leominster, MA</td>
+<td valign="top" align="center"><a href="https://jobs.infineon.com/careers/job/563808972068061">Apply</a></td>
+<td valign="top" align="center">Dec 4</td>
+</tr>
+<tr>
+<td valign="top"><strong>Micron</strong></td>
+<td valign="top">🧪 New College Grad - Dry Etch Process Engineer</td>
+<td valign="top">Boise, ID - Main Site</td>
+<td valign="top" align="center"><a href="https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Dry-Etch-Process-Engineer_JR115572">Apply</a></td>
+<td valign="top" align="center">Dec 4</td>
+</tr>
+<tr>
+<td valign="top">↳</td>
+<td valign="top">🧪 New College Grad - Equipment Engineer</td>
+<td valign="top">Manassas, VA - Fab 6</td>
+<td valign="top" align="center"><a href="https://micron.wd1.myworkdayjobs.com/External/job/Manassas-VA----Fab-6/New-College-Grad---Equipment-Engineer_JR114819">Apply</a></td>
+<td valign="top" align="center">Dec 4</td>
+</tr>
+<tr>
+<td valign="top"><strong>X-energy</strong></td>
+<td valign="top">🧪 Engineer I, Nuclear</td>
+<td valign="top">Rockville, MD</td>
+<td valign="top" align="center"><a href="https://xenergy.wd5.myworkdayjobs.com/X-energyUS/job/Rockville-MD/Engineer-I--Nuclear_R101485">Apply</a></td>
+<td valign="top" align="center">Dec 4</td>
 </tr>
 <tr>
 <td valign="top"><strong>GE Vernova</strong></td>
@@ -1420,10 +1413,10 @@ _Updated 2026-12-03 · 272 roles · 96 company boards scraped_
 <td valign="top" align="center">Dec 3</td>
 </tr>
 <tr>
-<td valign="top">↳</td>
-<td valign="top">⚙️ Power GaN TD Integration Engineer (2027 New College Graduate)</td>
-<td valign="top">USA - Vermont - Essex Junction</td>
-<td valign="top" align="center"><a href="https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/Power-GaN-TD-Integration-Engineer--2027-New-College-Graduate-_JR-2604425">Apply</a></td>
+<td valign="top"><strong>Mattson Technology</strong></td>
+<td valign="top">⚙️ Manufacturing Engineer 1</td>
+<td valign="top">Fremont, CA, United States</td>
+<td valign="top" align="center"><a href="https://eidg.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/3225">Apply</a></td>
 <td valign="top" align="center">Dec 3</td>
 </tr>
 <tr>
@@ -1439,27 +1432,6 @@ _Updated 2026-12-03 · 272 roles · 96 company boards scraped_
 <td valign="top">Cleveland, OH, United States</td>
 <td valign="top" align="center"><a href="https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2625600">Apply</a></td>
 <td valign="top" align="center">Dec 3</td>
-</tr>
-<tr>
-<td valign="top"><strong>Analog Devices</strong></td>
-<td valign="top">⚙️ Associate Processing Sustaining Engineer</td>
-<td valign="top">US, OR, Beaverton</td>
-<td valign="top" align="center"><a href="https://analogdevices.wd1.myworkdayjobs.com/External/job/US-OR-Beaverton/Associate-Processing-Sustaining-Engineer_R269553">Apply</a></td>
-<td valign="top" align="center">Dec 2</td>
-</tr>
-<tr>
-<td valign="top"><strong>GlobalFoundries</strong></td>
-<td valign="top">🧪 Equipment Engineer, Single Wafer Diffusion (2026 New College Graduate)</td>
-<td valign="top">USA - New York - Malta</td>
-<td valign="top" align="center"><a href="https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Equipment-Engineer--Single-Wafer-Diffusion--2026-New-College-Graduate-_JR-2606640">Apply</a></td>
-<td valign="top" align="center">Dec 2</td>
-</tr>
-<tr>
-<td valign="top">↳</td>
-<td valign="top">⚙️ Trainee Associate Engineer (Factory Automation)</td>
-<td valign="top">SGP - Woodlands</td>
-<td valign="top" align="center"><a href="https://globalfoundries.wd1.myworkdayjobs.com/External/job/SGP---Woodlands/Trainee-Associate-Engineer--Factory-Automation-_JR-2603819">Apply</a></td>
-<td valign="top" align="center">Dec 2</td>
 </tr>
 <tr>
 <td valign="top"><strong>Infineon Technologies</strong></td>
@@ -1518,13 +1490,6 @@ _Updated 2026-12-03 · 272 roles · 96 company boards scraped_
 <td valign="top" align="center">Dec 2</td>
 </tr>
 <tr>
-<td valign="top"><strong>GlobalFoundries</strong></td>
-<td valign="top">🧪 Associate Engineer Process Engineering (CVD)</td>
-<td valign="top">SGP - Woodlands</td>
-<td valign="top" align="center"><a href="https://globalfoundries.wd1.myworkdayjobs.com/External/job/SGP---Woodlands/Associate-Engineer-Process-Engineering--CVD-_JR-2605644">Apply</a></td>
-<td valign="top" align="center">Dec 1</td>
-</tr>
-<tr>
 <td valign="top"><strong>Infineon Technologies</strong></td>
 <td valign="top">⚙️ Graduate - Applications Engineer</td>
 <td valign="top">Livonia, MI</td>
@@ -1546,38 +1511,10 @@ _Updated 2026-12-03 · 272 roles · 96 company boards scraped_
 <td valign="top" align="center">Nov 30</td>
 </tr>
 <tr>
-<td valign="top"><strong>Applied Materials</strong></td>
-<td valign="top">⚙️ Applied Early Career - Installation Team Field Service Engineer</td>
-<td valign="top">3 Locations</td>
-<td valign="top" align="center"><a href="https://amat.wd1.myworkdayjobs.com/External/job/BoiseID/Applied-Early-Career---Installation-Team-Field-Service-Engineer_R2622705">Apply</a></td>
-<td valign="top" align="center">Nov 26</td>
-</tr>
-<tr>
-<td valign="top">↳</td>
-<td valign="top">⚙️ Applied Early Career Program - Field Service Engineer</td>
-<td valign="top">7 Locations</td>
-<td valign="top" align="center"><a href="https://amat.wd1.myworkdayjobs.com/External/job/PhoenixAZ/Applied-Early-Career-Program---Field-Service-Engineer_R2617841">Apply</a></td>
-<td valign="top" align="center">Nov 26</td>
-</tr>
-<tr>
 <td valign="top"><strong>GlobalFoundries</strong></td>
-<td valign="top">⚙️ Device Engineer, ULP CMOS (2027 New College Graduate)</td>
-<td valign="top">USA - New York - Malta</td>
-<td valign="top" align="center"><a href="https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Device-Engineer--ULP-CMOS--2026-New-College-Graduate-_JR-2604336">Apply</a></td>
-<td valign="top" align="center">Nov 26</td>
-</tr>
-<tr>
-<td valign="top">↳</td>
 <td valign="top">🧪 Environmental Engineer (2026 New College Graduate)</td>
 <td valign="top">USA - New York - Malta</td>
 <td valign="top" align="center"><a href="https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Environmental-Engineer--2027-New-College-Graduate-_JR-2606418">Apply</a></td>
-<td valign="top" align="center">Nov 26</td>
-</tr>
-<tr>
-<td valign="top">↳</td>
-<td valign="top">🧪 Photolithography Track Equipment Engineer (2026 New College Graduate)</td>
-<td valign="top">USA - New York - Malta</td>
-<td valign="top" align="center"><a href="https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Photolithography-Track-Equipment-Engineer--2027-New-College-Graduate-_JR-2606514">Apply</a></td>
 <td valign="top" align="center">Nov 26</td>
 </tr>
 <tr>
@@ -1595,13 +1532,6 @@ _Updated 2026-12-03 · 272 roles · 96 company boards scraped_
 <td valign="top" align="center">Nov 25</td>
 </tr>
 <tr>
-<td valign="top"><strong>Infineon Technologies</strong></td>
-<td valign="top">🧪 Graduate - Quality Control Engineer</td>
-<td valign="top">Leominster, MA</td>
-<td valign="top" align="center"><a href="https://jobs.infineon.com/careers/job/563808972068061">Apply</a></td>
-<td valign="top" align="center">Nov 25</td>
-</tr>
-<tr>
 <td valign="top"><strong>Micron</strong></td>
 <td valign="top">🧪 New College Grad - PCVD Process Engineer</td>
 <td valign="top">Boise, ID - Main Site</td>
@@ -1614,13 +1544,6 @@ _Updated 2026-12-03 · 272 roles · 96 company boards scraped_
 <td valign="top">Boise, ID - ID1</td>
 <td valign="top" align="center"><a href="https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/New-College-Grad---Semiconductor-Process-Engineer_JR116031">Apply</a></td>
 <td valign="top" align="center">Nov 25</td>
-</tr>
-<tr>
-<td valign="top"><strong>Analog Devices</strong></td>
-<td valign="top">⚙️ Associate Engineer, Industrial Engineering</td>
-<td valign="top">US, WA, Camas</td>
-<td valign="top" align="center"><a href="https://analogdevices.wd1.myworkdayjobs.com/External/job/US-WA-Camas/Associate-Engineer--Industrial-Engineering_R269503-1">Apply</a></td>
-<td valign="top" align="center">Nov 24</td>
 </tr>
 <tr>
 <td valign="top"><strong>GE Vernova</strong></td>
@@ -1654,7 +1577,7 @@ _Updated 2026-12-03 · 272 roles · 96 company boards scraped_
 <td valign="top">↳</td>
 <td valign="top">🧪 New College Grad - Shift Process Engineer</td>
 <td valign="top">Manassas, VA - Fab 6</td>
-<td valign="top" align="center"><a href="https://micron.wd1.myworkdayjobs.com/External/job/Manassas-VA----Fab-6/New-College-Grad---Shift-Process-Engineer_JR114405">Apply</a></td>
+<td valign="top" align="center"><a href="https://micron.wd1.myworkdayjobs.com/External/job/Manassas-VA----Fab-6/New-College-Grad---Shift-Process-Engineer_JR117467">Apply</a></td>
 <td valign="top" align="center">Nov 24</td>
 </tr>
 <tr>
@@ -1686,21 +1609,7 @@ _Updated 2026-12-03 · 272 roles · 96 company boards scraped_
 <td valign="top" align="center">Nov 22</td>
 </tr>
 <tr>
-<td valign="top"><strong>GlobalFoundries</strong></td>
-<td valign="top">⚙️ Silicon Photonics Device Engineer (2027 New College Graduate)</td>
-<td valign="top">USA - New York - Malta</td>
-<td valign="top" align="center"><a href="https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Silicon-Photonics-Device-Engineer--2027-New-College-Graduate-_JR-2604301">Apply</a></td>
-<td valign="top" align="center">Nov 21</td>
-</tr>
-<tr>
 <td valign="top"><strong>Micron</strong></td>
-<td valign="top">🧪 New College Grad - Dry Etch Process Engineer</td>
-<td valign="top">Boise, ID - Main Site</td>
-<td valign="top" align="center"><a href="https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Dry-Etch-Process-Engineer_JR115572">Apply</a></td>
-<td valign="top" align="center">Nov 21</td>
-</tr>
-<tr>
-<td valign="top">↳</td>
 <td valign="top">⚙️ New College Grad - ENGINEER, TD IE OPS</td>
 <td valign="top">Boise, ID - Main Site</td>
 <td valign="top" align="center"><a href="https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---ENGINEER--TD-IE-OPS_JR117346">Apply</a></td>
@@ -1735,32 +1644,11 @@ _Updated 2026-12-03 · 272 roles · 96 company boards scraped_
 <td valign="top" align="center">Nov 19</td>
 </tr>
 <tr>
-<td valign="top"><strong>GlobalFoundries</strong></td>
-<td valign="top">⚙️ Semiconductor Design Ground Rule Development Engineer (2027 New College Graduate)</td>
-<td valign="top">USA - Vermont - Essex Junction</td>
-<td valign="top" align="center"><a href="https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/Design-Manual-Publishing---Ground-Rule-Validation-Engineer--2027-New-College-Graduate-_JR-2604294">Apply</a></td>
-<td valign="top" align="center">Nov 18</td>
-</tr>
-<tr>
 <td valign="top"><strong>Solid Power</strong></td>
 <td valign="top">🧪 Materials Engineer I</td>
 <td valign="top">Thornton, Colorado</td>
 <td valign="top" align="center"><a href="https://job-boards.greenhouse.io/solidpower/jobs/6265733004">Apply</a></td>
 <td valign="top" align="center">Nov 18</td>
-</tr>
-<tr>
-<td valign="top"><strong>GlobalFoundries</strong></td>
-<td valign="top">⚙️ GaN &amp; Compound Semiconductor Device Technology Engineer (2027 New College Graduate)</td>
-<td valign="top">USA - New York - Malta</td>
-<td valign="top" align="center"><a href="https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/GaN---Compound-Semiconductor-Device-Technology-Engineer--2027-New-College-Graduate-_JR-2604443">Apply</a></td>
-<td valign="top" align="center">Nov 17</td>
-</tr>
-<tr>
-<td valign="top">↳</td>
-<td valign="top">⚙️ Heterogeneous Integrated Photonics Engineer (2027 New College Graduate)</td>
-<td valign="top">USA - New York - Malta</td>
-<td valign="top" align="center"><a href="https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Heterogeneous-Integrated-Photonics-Engineer--2027-New-College-Graduate-_JR-2604442">Apply</a></td>
-<td valign="top" align="center">Nov 17</td>
 </tr>
 <tr>
 <td valign="top"><strong>Micron</strong></td>
@@ -1771,7 +1659,7 @@ _Updated 2026-12-03 · 272 roles · 96 company boards scraped_
 </tr>
 <tr>
 <td valign="top"><strong>PsiQuantum</strong></td>
-<td valign="top">🧪 Associate Process Engineer</td>
+<td valign="top">🧪 Associate Optical Process Engineer</td>
 <td valign="top">Milpitas, California</td>
 <td valign="top" align="center"><a href="https://www.psiquantum.com/apply?gh_jid=8207424003">Apply</a></td>
 <td valign="top" align="center">Nov 17</td>
@@ -1796,13 +1684,6 @@ _Updated 2026-12-03 · 272 roles · 96 company boards scraped_
 <td valign="top">Owensboro, Kentucky, United States</td>
 <td valign="top" align="center"><a href="https://jobs.cargill.com/job/Owensboro-Associate-Engineer-Kent-42302/1372387657/">Apply</a></td>
 <td valign="top" align="center">Nov 14</td>
-</tr>
-<tr>
-<td valign="top"><strong>Analog Devices</strong></td>
-<td valign="top">🧪 Associate Equipment Engineer</td>
-<td valign="top">2 Locations</td>
-<td valign="top" align="center"><a href="https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Associate-Equipment-Engineer_R268923">Apply</a></td>
-<td valign="top" align="center">Nov 13</td>
 </tr>
 <tr>
 <td valign="top"><strong>Entegris</strong></td>
@@ -1830,13 +1711,6 @@ _Updated 2026-12-03 · 272 roles · 96 company boards scraped_
 <td valign="top">⚙️ Quantum 3DHI Engineer (2027 New College Graduate)</td>
 <td valign="top">2 Locations</td>
 <td valign="top" align="center"><a href="https://globalfoundries.wd1.myworkdayjobs.com/External/job/Essex-Junction/Quantum-NCG-3DHI-Engineer_JR-2605426">Apply</a></td>
-<td valign="top" align="center">Nov 12</td>
-</tr>
-<tr>
-<td valign="top">↳</td>
-<td valign="top">⚙️ Silicon Photonics Technology Development &amp; Integration Engineer (2027 New College Graduate)</td>
-<td valign="top">USA - New York - Malta</td>
-<td valign="top" align="center"><a href="https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Silicon-Photonics-Technology-Development---Integration-Engineer--2027-New-College-Graduate-_JR-2604303">Apply</a></td>
 <td valign="top" align="center">Nov 12</td>
 </tr>
 <tr>
@@ -1896,13 +1770,6 @@ _Updated 2026-12-03 · 272 roles · 96 company boards scraped_
 <td valign="top" align="center">Nov 6</td>
 </tr>
 <tr>
-<td valign="top"><strong>Cargill</strong></td>
-<td valign="top">⚙️ Associate Engineer</td>
-<td valign="top">Sidney, Ohio, United States</td>
-<td valign="top" align="center"><a href="https://jobs.cargill.com/job/Sidney-Associate-Engineer-Ohio-45365/1371003557/">Apply</a></td>
-<td valign="top" align="center">Nov 5</td>
-</tr>
-<tr>
 <td valign="top"><strong>Chemours</strong></td>
 <td valign="top">⚙️ Manufacturing Rotational Program Associate - Chemours Leadership LAB (Early Career)</td>
 <td valign="top">US - DE - Wilmington (Headquarters)</td>
@@ -1929,34 +1796,6 @@ _Updated 2026-12-03 · 272 roles · 96 company boards scraped_
 <td valign="top">Boise, ID - Main Site</td>
 <td valign="top" align="center"><a href="https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad--Engineer--Edge-Systems-Architecture_JR116433">Apply</a></td>
 <td valign="top" align="center">Nov 4</td>
-</tr>
-<tr>
-<td valign="top"><strong>Applied Materials</strong></td>
-<td valign="top">⚙️ Applications Engineer New College Grad- Bachelor&#39;s/Master&#39;s (Santa Clara/Austin)</td>
-<td valign="top">2 Locations</td>
-<td valign="top" align="center"><a href="https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Applications-Engineer-New-College-Grad--Bachelor-s-Master-s--Santa-Clara-Austin-_R2632413">Apply</a></td>
-<td valign="top" align="center">Nov 3</td>
-</tr>
-<tr>
-<td valign="top">↳</td>
-<td valign="top">⚙️ Technical Project/Program Management I New College Grad- Bachelor&#39;s (Austin, TX)</td>
-<td valign="top">Austin,TX</td>
-<td valign="top" align="center"><a href="https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Industrial-Engineer-I--New-College-Grad--Bachelor-s--Austin--TX-_R2626688">Apply</a></td>
-<td valign="top" align="center">Nov 3</td>
-</tr>
-<tr>
-<td valign="top"><strong>Micron</strong></td>
-<td valign="top">⚙️ New College Grad - Manufacturing Development Engineering (MDE) Shift Engineer</td>
-<td valign="top">Boise, ID - Main Site</td>
-<td valign="top" align="center"><a href="https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Manufacturing-Development-Engineering--MDE--Shift-Engineer_JR116705">Apply</a></td>
-<td valign="top" align="center">Nov 3</td>
-</tr>
-<tr>
-<td valign="top">↳</td>
-<td valign="top">⚙️ New College Grad - NAND &amp; SSD Applications Engineer</td>
-<td valign="top">2 Locations</td>
-<td valign="top" align="center"><a href="https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---NAND---SSD-Applications-Engineer_JR115037">Apply</a></td>
-<td valign="top" align="center">Nov 3</td>
 </tr>
 </tbody>
 </table>

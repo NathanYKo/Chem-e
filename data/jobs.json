@@ -156,6 +156,32 @@
     "first_seen": "2026-12-04"
   },
   {
+    "id": "successfactors:careers.skyworksinc.com:1456189900",
+    "company": "Skyworks Solutions",
+    "category": "Semiconductors \u0026 Electronics",
+    "title": "Test Engineering Summer Intern (May-Aug '27)",
+    "location": "Hillsboro, OR, United States",
+    "url": "https://careers.skyworksinc.com/job/Hillsboro-Test-Engineering-Summer-Intern-%28May-Aug-'27%29-OR-97006/1456189900/",
+    "source": "successfactors",
+    "posted": "2026-12-04",
+    "level": "Internship",
+    "fit": "Engineering",
+    "first_seen": "2026-12-05"
+  },
+  {
+    "id": "oracle:edbz.fa.us2.oraclecloud.com:25016327",
+    "company": "Texas Instruments",
+    "category": "Semiconductors \u0026 Electronics",
+    "title": "Magnetics Systems Engineering Intern",
+    "location": "Santa Clara, CA, United States",
+    "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25016327",
+    "source": "oracle",
+    "posted": "2026-12-04",
+    "level": "Internship",
+    "fit": "Engineering",
+    "first_seen": "2026-12-05"
+  },
+  {
     "id": "workday:xenergy:/job/Oak-Ridge-TN/Process-Engineering-Internship---Summer-2027_R101363",
     "company": "X-energy",
     "category": "Batteries, Climate \u0026 Nuclear",
@@ -727,6 +753,19 @@
     "first_seen": "2026-12-02"
   },
   {
+    "id": "workday:chemours:/job/US---WV---Belle/Chemical-Engineering-Spring-Co-op_JR15291",
+    "company": "Chemours",
+    "category": "Chemicals \u0026 Materials",
+    "title": "Chemical Engineering Spring Co-op",
+    "location": "US - WV - Belle",
+    "url": "https://chemours.wd103.myworkdayjobs.com/Chemours/job/US---WV---Belle/Chemical-Engineering-Spring-Co-op_JR15291",
+    "source": "workday",
+    "posted": "2026-12-01",
+    "level": "Co-op",
+    "fit": "ChemE",
+    "first_seen": "2026-12-01"
+  },
+  {
     "id": "workday:globalfoundries:/job/USA---New-York---Malta/Equipment-Engineer--Single-Wafer-Diffusion--2026-New-College-Graduate-_JR-2606640",
     "company": "GlobalFoundries",
     "category": "Semiconductors \u0026 Electronics",
@@ -948,19 +987,6 @@
     "first_seen": "2026-11-22"
   },
   {
-    "id": "workday:chemours:/job/US---WV---Belle/Chemical-Engineering-Spring-Co-op_JR15291",
-    "company": "Chemours",
-    "category": "Chemicals \u0026 Materials",
-    "title": "Chemical Engineering Spring Co-op",
-    "location": "US - WV - Belle",
-    "url": "https://chemours.wd103.myworkdayjobs.com/Chemours/job/US---WV---Belle/Chemical-Engineering-Spring-Co-op_JR15291",
-    "source": "workday",
-    "posted": "2026-11-30",
-    "level": "Co-op",
-    "fit": "ChemE",
-    "first_seen": "2026-12-01"
-  },
-  {
     "id": "successfactors:jobs.exxonmobil.com:1426957200",
     "company": "ExxonMobil",
     "category": "Oil, Gas \u0026 Energy",
@@ -1143,19 +1169,6 @@
     "first_seen": "2026-11-22"
   },
   {
-    "id": "successfactors:careers.skyworksinc.com:1445094800",
-    "company": "Skyworks Solutions",
-    "category": "Semiconductors \u0026 Electronics",
-    "title": "Test Engineering Intern",
-    "location": "Greensboro, United States",
-    "url": "https://careers.skyworksinc.com/job/Greensboro-Test-Engineering-Intern-NC-27409/1445094800/",
-    "source": "successfactors",
-    "posted": "2026-11-27",
-    "level": "Internship",
-    "fit": "Engineering",
-    "first_seen": "2026-12-04"
-  },
-  {
     "id": "workday:globalfoundries:/job/TWN---Tai-wan---Hsinchu/Field-Application-Engineer-Intern--Taiwan_JR-2604215",
     "company": "GlobalFoundries",
     "category": "Semiconductors \u0026 Electronics",
@@ -1195,12 +1208,12 @@
     "first_seen": "2026-11-22"
   },
   {
-    "id": "successfactors:careers.skyworksinc.com:1444661300",
+    "id": "successfactors:careers.skyworksinc.com:1444666000",
     "company": "Skyworks Solutions",
     "category": "Semiconductors \u0026 Electronics",
     "title": "Product Engineering Intern",
-    "location": "Greensboro, United States",
-    "url": "https://careers.skyworksinc.com/job/Greensboro-Product-Engineering-Intern-NC-27409/1444661300/",
+    "location": "Hillsboro, United States",
+    "url": "https://careers.skyworksinc.com/job/Hillsboro-Product-Engineering-Intern-IL-97124/1444666000/",
     "source": "successfactors",
     "posted": "2026-11-26",
     "level": "Internship",
@@ -1208,12 +1221,12 @@
     "first_seen": "2026-11-22"
   },
   {
-    "id": "successfactors:careers.skyworksinc.com:1444666000",
+    "id": "successfactors:careers.skyworksinc.com:1444661300",
     "company": "Skyworks Solutions",
     "category": "Semiconductors \u0026 Electronics",
     "title": "Product Engineering Intern",
-    "location": "Hillsboro, United States",
-    "url": "https://careers.skyworksinc.com/job/Hillsboro-Product-Engineering-Intern-IL-97124/1444666000/",
+    "location": "Greensboro, United States",
+    "url": "https://careers.skyworksinc.com/job/Greensboro-Product-Engineering-Intern-NC-27409/1444661300/",
     "source": "successfactors",
     "posted": "2026-11-26",
     "level": "Internship",
@@ -1232,6 +1245,19 @@
     "level": "Co-op",
     "fit": "Engineering",
     "first_seen": "2026-11-22"
+  },
+  {
+    "id": "successfactors:careers.skyworksinc.com:1444545600",
+    "company": "Skyworks Solutions",
+    "category": "Semiconductors \u0026 Electronics",
+    "title": "Test Engineering Intern",
+    "location": "Greensboro, United States",
+    "url": "https://careers.skyworksinc.com/job/Greensboro-Test-Engineering-Intern-NC-27409/1444545600/",
+    "source": "successfactors",
+    "posted": "2026-11-26",
+    "level": "Internship",
+    "fit": "Engineering",
+    "first_seen": "2026-12-05"
   },
   {
     "id": "workday:asml:/job/San-Diego-CA-USA/Internship-Timing-and-Energy-Controls_J-00358421",
@@ -1442,12 +1468,12 @@
     "first_seen": "2026-11-22"
   },
   {
-    "id": "successfactors:careers.skyworksinc.com:1444336900",
+    "id": "successfactors:careers.skyworksinc.com:1444081600",
     "company": "Skyworks Solutions",
     "category": "Semiconductors \u0026 Electronics",
     "title": "Test Engineering Intern",
-    "location": "Chandler, United States",
-    "url": "https://careers.skyworksinc.com/job/Chandler-Test-Engineering-Intern-MN-85226/1444336900/",
+    "location": "Chelmsford, United States",
+    "url": "https://careers.skyworksinc.com/job/Chelmsford-Test-Engineering-Intern-MA-01824-2558/1444081600/",
     "source": "successfactors",
     "posted": "2026-11-25",
     "level": "Internship",
@@ -1455,12 +1481,12 @@
     "first_seen": "2026-11-22"
   },
   {
-    "id": "successfactors:careers.skyworksinc.com:1444081600",
+    "id": "successfactors:careers.skyworksinc.com:1444336900",
     "company": "Skyworks Solutions",
     "category": "Semiconductors \u0026 Electronics",
     "title": "Test Engineering Intern",
-    "location": "Chelmsford, United States",
-    "url": "https://careers.skyworksinc.com/job/Chelmsford-Test-Engineering-Intern-MA-01824-2558/1444081600/",
+    "location": "Chandler, United States",
+    "url": "https://careers.skyworksinc.com/job/Chandler-Test-Engineering-Intern-MN-85226/1444336900/",
     "source": "successfactors",
     "posted": "2026-11-25",
     "level": "Internship",
@@ -1505,6 +1531,19 @@
     "level": "Internship",
     "fit": "ChemE",
     "first_seen": "2026-11-25"
+  },
+  {
+    "id": "workday:chemours:/job/US---NJ---Deepwater/Chemical-Engineering-Spring--Summer-Co-op_JR15223",
+    "company": "Chemours",
+    "category": "Chemicals \u0026 Materials",
+    "title": "Chemical Engineering Spring- Summer Co-op",
+    "location": "US - NJ - Deepwater",
+    "url": "https://chemours.wd103.myworkdayjobs.com/Chemours/job/US---NJ---Deepwater/Chemical-Engineering-Spring--Summer-Co-op_JR15223",
+    "source": "workday",
+    "posted": "2026-11-24",
+    "level": "Co-op",
+    "fit": "ChemE",
+    "first_seen": "2026-11-23"
   },
   {
     "id": "workday:ecolab:/job/POL---Malopolskie---Krakw/Indirect-Operations-Specialist_R00311093",
@@ -1663,19 +1702,6 @@
     "first_seen": "2026-11-22"
   },
   {
-    "id": "successfactors:careers.skyworksinc.com:1443841500",
-    "company": "Skyworks Solutions",
-    "category": "Semiconductors \u0026 Electronics",
-    "title": "Process Engineering Intern",
-    "location": "Richardson, United States",
-    "url": "https://careers.skyworksinc.com/job/Richardson-Process-Engineering-Intern-TX-75080/1443841500/",
-    "source": "successfactors",
-    "posted": "2026-11-24",
-    "level": "Internship",
-    "fit": "ChemE",
-    "first_seen": "2026-12-04"
-  },
-  {
     "id": "successfactors:careers.skyworksinc.com:1443685000",
     "company": "Skyworks Solutions",
     "category": "Semiconductors \u0026 Electronics",
@@ -1791,19 +1817,6 @@
     "level": "Internship",
     "fit": "Engineering",
     "first_seen": "2026-11-22"
-  },
-  {
-    "id": "workday:chemours:/job/US---NJ---Deepwater/Chemical-Engineering-Spring--Summer-Co-op_JR15223",
-    "company": "Chemours",
-    "category": "Chemicals \u0026 Materials",
-    "title": "Chemical Engineering Spring- Summer Co-op",
-    "location": "US - NJ - Deepwater",
-    "url": "https://chemours.wd103.myworkdayjobs.com/Chemours/job/US---NJ---Deepwater/Chemical-Engineering-Spring--Summer-Co-op_JR15223",
-    "source": "workday",
-    "posted": "2026-11-23",
-    "level": "Co-op",
-    "fit": "ChemE",
-    "first_seen": "2026-11-23"
   },
   {
     "id": "workday:gevernova:/job/Brossard/Programme-de-Dveloppement-Ingnierie-Edison-de-GE-Vernova-Hydro-Power---Hydro-Power-Edison-Engineering-Development-Program---Canada-2027_R5059462-2",
@@ -1934,6 +1947,19 @@
     "level": "Co-op",
     "fit": "Engineering",
     "first_seen": "2026-11-22"
+  },
+  {
+    "id": "successfactors:careers.skyworksinc.com:1453124300",
+    "company": "Skyworks Solutions",
+    "category": "Semiconductors \u0026 Electronics",
+    "title": "Product Engineering Summer/Fall Co-Op (June-Dec'27)",
+    "location": "Irvine, CA, United States",
+    "url": "https://careers.skyworksinc.com/job/Irvine-Product-Engineering-SummerFall-Co-Op-%28June-Dec'27%29-CA-92617/1453124300/",
+    "source": "successfactors",
+    "posted": "2026-11-23",
+    "level": "Co-op",
+    "fit": "Engineering",
+    "first_seen": "2026-12-05"
   },
   {
     "id": "successfactors:careers.skyworksinc.com:1424368500",
@@ -2100,19 +2126,6 @@
     "source": "workday",
     "posted": "2026-11-19",
     "level": "Co-op",
-    "fit": "Engineering",
-    "first_seen": "2026-11-19"
-  },
-  {
-    "id": "oracle:ibqbjb.fa.ocs.oraclecloud.com:162578",
-    "company": "Honeywell",
-    "category": "Chemicals \u0026 Materials",
-    "title": "Project Engineer I",
-    "location": "Atlanta, GA, United States",
-    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/162578",
-    "source": "oracle",
-    "posted": "2026-11-19",
-    "level": "New Grad / Early Career",
     "fit": "Engineering",
     "first_seen": "2026-11-19"
   },
@@ -2362,19 +2375,6 @@
     "level": "Internship",
     "fit": "Engineering",
     "first_seen": "2026-11-18"
-  },
-  {
-    "id": "successfactors:careers.skyworksinc.com:1451742400",
-    "company": "Skyworks Solutions",
-    "category": "Semiconductors \u0026 Electronics",
-    "title": "Product Engineering Summer/Fall Co-Op (June - Dec '27)",
-    "location": "Irvine, CA, United States",
-    "url": "https://careers.skyworksinc.com/job/Irvine-Product-Engineering-SummerFall-Co-Op-%28June-Dec-'27%29-CA-92617/1451742400/",
-    "source": "successfactors",
-    "posted": "2026-11-18",
-    "level": "Co-op",
-    "fit": "Engineering",
-    "first_seen": "2026-12-04"
   },
   {
     "id": "successfactors:careers.skyworksinc.com:1432089900",
@@ -2817,6 +2817,19 @@
     "level": "Internship",
     "fit": "Engineering",
     "first_seen": "2026-11-22"
+  },
+  {
+    "id": "successfactors:careers.skyworksinc.com:1450515300",
+    "company": "Skyworks Solutions",
+    "category": "Semiconductors \u0026 Electronics",
+    "title": "Process Engineering Intern",
+    "location": "Richardson, United States",
+    "url": "https://careers.skyworksinc.com/job/Richardson-Process-Engineering-Intern-TX-75080/1450515300/",
+    "source": "successfactors",
+    "posted": "2026-11-13",
+    "level": "Internship",
+    "fit": "ChemE",
+    "first_seen": "2026-12-05"
   },
   {
     "id": "oracle:edbz.fa.us2.oraclecloud.com:25016015",
@@ -3443,6 +3456,19 @@
     "first_seen": "2026-11-22"
   },
   {
+    "id": "workday:chemours:/job/US---DE---Wilmington-Headquarters/Manufacturing-Rotational-Program-Associate---Chemours-Leadership-LAB--Early-Career-_JR15310",
+    "company": "Chemours",
+    "category": "Chemicals \u0026 Materials",
+    "title": "Manufacturing Rotational Program Associate - Chemours Leadership LAB (Early Career)",
+    "location": "US - DE - Wilmington (Headquarters)",
+    "url": "https://chemours.wd103.myworkdayjobs.com/Chemours/job/US---DE---Wilmington-Headquarters/Manufacturing-Rotational-Program-Associate---Chemours-Leadership-LAB--Early-Career-_JR15310",
+    "source": "workday",
+    "posted": "2026-11-05",
+    "level": "New Grad / Early Career",
+    "fit": "Engineering",
+    "first_seen": "2026-11-16"
+  },
+  {
     "id": "workday:gevernova:/job/Field-Engineer-Intern_R5054427-2",
     "company": "GE Vernova",
     "category": "Oil, Gas \u0026 Energy",
@@ -3480,31 +3506,5 @@
     "level": "Internship",
     "fit": "Engineering",
     "first_seen": "2026-12-04"
-  },
-  {
-    "id": "workday:chemours:/job/US---DE---Wilmington-Headquarters/Manufacturing-Rotational-Program-Associate---Chemours-Leadership-LAB--Early-Career-_JR15310",
-    "company": "Chemours",
-    "category": "Chemicals \u0026 Materials",
-    "title": "Manufacturing Rotational Program Associate - Chemours Leadership LAB (Early Career)",
-    "location": "US - DE - Wilmington (Headquarters)",
-    "url": "https://chemours.wd103.myworkdayjobs.com/Chemours/job/US---DE---Wilmington-Headquarters/Manufacturing-Rotational-Program-Associate---Chemours-Leadership-LAB--Early-Career-_JR15310",
-    "source": "workday",
-    "posted": "2026-11-04",
-    "level": "New Grad / Early Career",
-    "fit": "Engineering",
-    "first_seen": "2026-11-16"
-  },
-  {
-    "id": "workday:kla:/job/Ann-Arbor-MI/Applications-Engineering-Intern_2642296-1",
-    "company": "KLA",
-    "category": "Semiconductors \u0026 Electronics",
-    "title": "Applications Engineering Intern",
-    "location": "Ann Arbor, MI",
-    "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Applications-Engineering-Intern_2642296-1",
-    "source": "workday",
-    "posted": "2026-11-04",
-    "level": "Internship",
-    "fit": "Engineering",
-    "first_seen": "2026-11-16"
   }
 ]

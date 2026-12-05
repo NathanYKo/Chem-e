@@ -11,14 +11,14 @@ The table below is the live list, rewritten on every scrape. Same data: [`JOBS.m
 
 <!-- jobs:start -->
 
-_Updated 2026-12-04 · 270 roles · 96 company boards scraped_
+_Updated 2026-12-05 · 270 roles · 96 company boards scraped (35 unreachable this run)_
 
 **Fit:** 🧪 = title names a ChemE discipline (process, polymer, refining, bioprocess…) · ⚙️ = general engineering early-talent role at a chem-heavy employer (usually open to ChemE majors)
 
-**Jump to:** [Internships (163)](#internships) · [Co-ops (30)](#co-ops) · [New Grad / Early Career (77)](#new-grad)
+**Jump to:** [Internships (164)](#internships) · [Co-ops (30)](#co-ops) · [New Grad / Early Career (76)](#new-grad)
 
 <a id="internships"></a>
-## 🎓 Internships (163)
+## 🎓 Internships (164)
 
 <table>
 <thead>
@@ -71,6 +71,20 @@ _Updated 2026-12-04 · 270 roles · 96 company boards scraped_
 <td valign="top">⚙️ Systems Engineering Intern</td>
 <td valign="top">Milpitas, CA</td>
 <td valign="top" align="center"><a href="https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Systems-Engineering-Intern_2643782-2">Apply</a></td>
+<td valign="top" align="center">Dec 4</td>
+</tr>
+<tr>
+<td valign="top"><strong>Skyworks Solutions</strong></td>
+<td valign="top">⚙️ Test Engineering Summer Intern (May-Aug &#39;27)</td>
+<td valign="top">Hillsboro, OR, United States</td>
+<td valign="top" align="center"><a href="https://careers.skyworksinc.com/job/Hillsboro-Test-Engineering-Summer-Intern-%28May-Aug-&#39;27%29-OR-97006/1456189900/">Apply</a></td>
+<td valign="top" align="center">Dec 4</td>
+</tr>
+<tr>
+<td valign="top"><strong>Texas Instruments</strong></td>
+<td valign="top">⚙️ Magnetics Systems Engineering Intern</td>
+<td valign="top">Santa Clara, CA, United States</td>
+<td valign="top" align="center"><a href="https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25016327">Apply</a></td>
 <td valign="top" align="center">Dec 4</td>
 </tr>
 <tr>
@@ -333,13 +347,6 @@ _Updated 2026-12-04 · 270 roles · 96 company boards scraped_
 <td valign="top" align="center">Nov 27</td>
 </tr>
 <tr>
-<td valign="top">↳</td>
-<td valign="top">⚙️ Test Engineering Intern</td>
-<td valign="top">Greensboro, United States</td>
-<td valign="top" align="center"><a href="https://careers.skyworksinc.com/job/Greensboro-Test-Engineering-Intern-NC-27409/1445094800/">Apply</a></td>
-<td valign="top" align="center">Nov 27</td>
-</tr>
-<tr>
 <td valign="top"><strong>GlobalFoundries</strong></td>
 <td valign="top">⚙️ Field Application Engineer Intern, Taiwan</td>
 <td valign="top">TWN - T&#39;ai-wan - Hsinchu</td>
@@ -363,15 +370,22 @@ _Updated 2026-12-04 · 270 roles · 96 company boards scraped_
 <tr>
 <td valign="top">↳</td>
 <td valign="top">⚙️ Product Engineering Intern</td>
+<td valign="top">Hillsboro, United States</td>
+<td valign="top" align="center"><a href="https://careers.skyworksinc.com/job/Hillsboro-Product-Engineering-Intern-IL-97124/1444666000/">Apply</a></td>
+<td valign="top" align="center">Nov 26</td>
+</tr>
+<tr>
+<td valign="top">↳</td>
+<td valign="top">⚙️ Product Engineering Intern</td>
 <td valign="top">Greensboro, United States</td>
 <td valign="top" align="center"><a href="https://careers.skyworksinc.com/job/Greensboro-Product-Engineering-Intern-NC-27409/1444661300/">Apply</a></td>
 <td valign="top" align="center">Nov 26</td>
 </tr>
 <tr>
 <td valign="top">↳</td>
-<td valign="top">⚙️ Product Engineering Intern</td>
-<td valign="top">Hillsboro, United States</td>
-<td valign="top" align="center"><a href="https://careers.skyworksinc.com/job/Hillsboro-Product-Engineering-Intern-IL-97124/1444666000/">Apply</a></td>
+<td valign="top">⚙️ Test Engineering Intern</td>
+<td valign="top">Greensboro, United States</td>
+<td valign="top" align="center"><a href="https://careers.skyworksinc.com/job/Greensboro-Test-Engineering-Intern-NC-27409/1444545600/">Apply</a></td>
 <td valign="top" align="center">Nov 26</td>
 </tr>
 <tr>
@@ -461,15 +475,15 @@ _Updated 2026-12-04 · 270 roles · 96 company boards scraped_
 <tr>
 <td valign="top">↳</td>
 <td valign="top">⚙️ Test Engineering Intern</td>
-<td valign="top">Chandler, United States</td>
-<td valign="top" align="center"><a href="https://careers.skyworksinc.com/job/Chandler-Test-Engineering-Intern-MN-85226/1444336900/">Apply</a></td>
+<td valign="top">Chelmsford, United States</td>
+<td valign="top" align="center"><a href="https://careers.skyworksinc.com/job/Chelmsford-Test-Engineering-Intern-MA-01824-2558/1444081600/">Apply</a></td>
 <td valign="top" align="center">Nov 25</td>
 </tr>
 <tr>
 <td valign="top">↳</td>
 <td valign="top">⚙️ Test Engineering Intern</td>
-<td valign="top">Chelmsford, United States</td>
-<td valign="top" align="center"><a href="https://careers.skyworksinc.com/job/Chelmsford-Test-Engineering-Intern-MA-01824-2558/1444081600/">Apply</a></td>
+<td valign="top">Chandler, United States</td>
+<td valign="top" align="center"><a href="https://careers.skyworksinc.com/job/Chandler-Test-Engineering-Intern-MN-85226/1444336900/">Apply</a></td>
 <td valign="top" align="center">Nov 25</td>
 </tr>
 <tr>
@@ -547,13 +561,6 @@ _Updated 2026-12-04 · 270 roles · 96 company boards scraped_
 <td valign="top">⚙️ Packaging Engineering Intern</td>
 <td valign="top">Greensboro, United States</td>
 <td valign="top" align="center"><a href="https://careers.skyworksinc.com/job/Greensboro-Packaging-Engineering-Intern-NC-27409/1443882000/">Apply</a></td>
-<td valign="top" align="center">Nov 24</td>
-</tr>
-<tr>
-<td valign="top">↳</td>
-<td valign="top">🧪 Process Engineering Intern</td>
-<td valign="top">Richardson, United States</td>
-<td valign="top" align="center"><a href="https://careers.skyworksinc.com/job/Richardson-Process-Engineering-Intern-TX-75080/1443841500/">Apply</a></td>
 <td valign="top" align="center">Nov 24</td>
 </tr>
 <tr>
@@ -921,6 +928,13 @@ _Updated 2026-12-04 · 270 roles · 96 company boards scraped_
 <td valign="top" align="center">Nov 13</td>
 </tr>
 <tr>
+<td valign="top">↳</td>
+<td valign="top">🧪 Process Engineering Intern</td>
+<td valign="top">Richardson, United States</td>
+<td valign="top" align="center"><a href="https://careers.skyworksinc.com/job/Richardson-Process-Engineering-Intern-TX-75080/1450515300/">Apply</a></td>
+<td valign="top" align="center">Nov 13</td>
+</tr>
+<tr>
 <td valign="top"><strong>Texas Instruments</strong></td>
 <td valign="top">⚙️ Product Engineering Failure Analysis Intern</td>
 <td valign="top">Dallas, TX, United States</td>
@@ -1165,13 +1179,6 @@ _Updated 2026-12-04 · 270 roles · 96 company boards scraped_
 <td valign="top" align="center"><a href="https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---CA---San-Jose-Ridder/Internship---Field-Application-Engineer_20261644">Apply</a></td>
 <td valign="top" align="center">Nov 5</td>
 </tr>
-<tr>
-<td valign="top"><strong>KLA</strong></td>
-<td valign="top">⚙️ Applications Engineering Intern</td>
-<td valign="top">Ann Arbor, MI</td>
-<td valign="top" align="center"><a href="https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Applications-Engineering-Intern_2642296-1">Apply</a></td>
-<td valign="top" align="center">Nov 4</td>
-</tr>
 </tbody>
 </table>
 
@@ -1225,21 +1232,21 @@ _Updated 2026-12-04 · 270 roles · 96 company boards scraped_
 <td valign="top" align="center">Dec 2</td>
 </tr>
 <tr>
-<td valign="top">↳</td>
+<td valign="top"><strong>Chemours</strong></td>
+<td valign="top">🧪 Chemical Engineering Spring Co-op</td>
+<td valign="top">US - WV - Belle</td>
+<td valign="top" align="center"><a href="https://chemours.wd103.myworkdayjobs.com/Chemours/job/US---WV---Belle/Chemical-Engineering-Spring-Co-op_JR15291">Apply</a></td>
+<td valign="top" align="center">Dec 1</td>
+</tr>
+<tr>
+<td valign="top"><strong>Skyworks Solutions</strong></td>
 <td valign="top">⚙️ Component Engineering Summer/Fall Co-Op (June - Dec &#39;27)</td>
 <td valign="top">Irvine, CA, United States</td>
 <td valign="top" align="center"><a href="https://careers.skyworksinc.com/job/Irvine-Component-Engineering-SummerFall-Co-Op-%28June-Dec-&#39;27%29-CA-92617/1454901000/">Apply</a></td>
 <td valign="top" align="center">Dec 1</td>
 </tr>
 <tr>
-<td valign="top"><strong>Chemours</strong></td>
-<td valign="top">🧪 Chemical Engineering Spring Co-op</td>
-<td valign="top">US - WV - Belle</td>
-<td valign="top" align="center"><a href="https://chemours.wd103.myworkdayjobs.com/Chemours/job/US---WV---Belle/Chemical-Engineering-Spring-Co-op_JR15291">Apply</a></td>
-<td valign="top" align="center">Nov 30</td>
-</tr>
-<tr>
-<td valign="top"><strong>Skyworks Solutions</strong></td>
+<td valign="top">↳</td>
 <td valign="top">⚙️ Modeling Engineer Summer/Fall Co-Op (June-Dec &#39;27)</td>
 <td valign="top">Irvine, CA, United States</td>
 <td valign="top" align="center"><a href="https://careers.skyworksinc.com/job/Irvine-Modeling-Engineer-SummerFall-Co-Op-%28June-Dec-&#39;27%29-CA-92617/1454307200/">Apply</a></td>
@@ -1278,13 +1285,20 @@ _Updated 2026-12-04 · 270 roles · 96 company boards scraped_
 <td valign="top">🧪 Chemical Engineering Spring- Summer Co-op</td>
 <td valign="top">US - NJ - Deepwater</td>
 <td valign="top" align="center"><a href="https://chemours.wd103.myworkdayjobs.com/Chemours/job/US---NJ---Deepwater/Chemical-Engineering-Spring--Summer-Co-op_JR15223">Apply</a></td>
-<td valign="top" align="center">Nov 23</td>
+<td valign="top" align="center">Nov 24</td>
 </tr>
 <tr>
 <td valign="top"><strong>Skyworks Solutions</strong></td>
 <td valign="top">⚙️ High frequency PA design, Winter/Spring Engineering Co-op (Jan-June &#39;27)</td>
 <td valign="top">Newbury Park, CA, United States</td>
 <td valign="top" align="center"><a href="https://careers.skyworksinc.com/job/Newbury-Park-High-frequency-PA-design%2C-WinterSpring-Engineering-Co-op-%28Jan-June-&#39;27%29-CA-91320/1424304500/">Apply</a></td>
+<td valign="top" align="center">Nov 23</td>
+</tr>
+<tr>
+<td valign="top">↳</td>
+<td valign="top">⚙️ Product Engineering Summer/Fall Co-Op (June-Dec&#39;27)</td>
+<td valign="top">Irvine, CA, United States</td>
+<td valign="top" align="center"><a href="https://careers.skyworksinc.com/job/Irvine-Product-Engineering-SummerFall-Co-Op-%28June-Dec&#39;27%29-CA-92617/1453124300/">Apply</a></td>
 <td valign="top" align="center">Nov 23</td>
 </tr>
 <tr>
@@ -1317,13 +1331,6 @@ _Updated 2026-12-04 · 270 roles · 96 company boards scraped_
 </tr>
 <tr>
 <td valign="top"><strong>Skyworks Solutions</strong></td>
-<td valign="top">⚙️ Product Engineering Summer/Fall Co-Op (June - Dec &#39;27)</td>
-<td valign="top">Irvine, CA, United States</td>
-<td valign="top" align="center"><a href="https://careers.skyworksinc.com/job/Irvine-Product-Engineering-SummerFall-Co-Op-%28June-Dec-&#39;27%29-CA-92617/1451742400/">Apply</a></td>
-<td valign="top" align="center">Nov 18</td>
-</tr>
-<tr>
-<td valign="top">↳</td>
 <td valign="top">⚙️ Reliability Lab Summer/Fall Co-Op (June - Dec &#39;27)</td>
 <td valign="top">Newbury Park, CA, United States</td>
 <td valign="top" align="center"><a href="https://careers.skyworksinc.com/job/Newbury-Park-Reliability-Lab-SummerFall-Co-Op-%28June-Dec-&#39;27%29-CA-91320/1432089900/">Apply</a></td>
@@ -1403,7 +1410,7 @@ _Updated 2026-12-04 · 270 roles · 96 company boards scraped_
 </table>
 
 <a id="new-grad"></a>
-## 🚀 New Grad / Early Career (77)
+## 🚀 New Grad / Early Career (76)
 
 <table>
 <thead>
@@ -1788,13 +1795,6 @@ _Updated 2026-12-04 · 270 roles · 96 company boards scraped_
 <td valign="top" align="center">Nov 20</td>
 </tr>
 <tr>
-<td valign="top"><strong>Honeywell</strong></td>
-<td valign="top">⚙️ Project Engineer I</td>
-<td valign="top">Atlanta, GA, United States</td>
-<td valign="top" align="center"><a href="https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/162578">Apply</a></td>
-<td valign="top" align="center">Nov 19</td>
-</tr>
-<tr>
 <td valign="top"><strong>Applied Materials</strong></td>
 <td valign="top">⚙️ 2027 Process Support Engineer, New College Grad - Bachelor&#39;s or Master&#39;s (Multiple Locations!)</td>
 <td valign="top">3 Locations</td>
@@ -1942,18 +1942,18 @@ _Updated 2026-12-04 · 270 roles · 96 company boards scraped_
 <td valign="top" align="center">Nov 6</td>
 </tr>
 <tr>
-<td valign="top">↳</td>
-<td valign="top">⚙️ Graduate - Sustaining Product Engineer</td>
-<td valign="top">Leominster, MA</td>
-<td valign="top" align="center"><a href="https://jobs.infineon.com/careers/job/563808972284009">Apply</a></td>
-<td valign="top" align="center">Nov 5</td>
-</tr>
-<tr>
 <td valign="top"><strong>Chemours</strong></td>
 <td valign="top">⚙️ Manufacturing Rotational Program Associate - Chemours Leadership LAB (Early Career)</td>
 <td valign="top">US - DE - Wilmington (Headquarters)</td>
 <td valign="top" align="center"><a href="https://chemours.wd103.myworkdayjobs.com/Chemours/job/US---DE---Wilmington-Headquarters/Manufacturing-Rotational-Program-Associate---Chemours-Leadership-LAB--Early-Career-_JR15310">Apply</a></td>
-<td valign="top" align="center">Nov 4</td>
+<td valign="top" align="center">Nov 5</td>
+</tr>
+<tr>
+<td valign="top"><strong>Infineon Technologies</strong></td>
+<td valign="top">⚙️ Graduate - Sustaining Product Engineer</td>
+<td valign="top">Leominster, MA</td>
+<td valign="top" align="center"><a href="https://jobs.infineon.com/careers/job/563808972284009">Apply</a></td>
+<td valign="top" align="center">Nov 5</td>
 </tr>
 </tbody>
 </table>

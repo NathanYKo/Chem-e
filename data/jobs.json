@@ -169,6 +169,19 @@
     "first_seen": "2026-12-18"
   },
   {
+    "id": "workday:micron:/job/Manassas-VA----Fab-6/Equipment-Engineer_JR119830",
+    "company": "Micron",
+    "category": "Semiconductors \u0026 Electronics",
+    "title": "New College Grad - Equipment Engineer",
+    "location": "Manassas, VA - Fab 6",
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Manassas-VA----Fab-6/Equipment-Engineer_JR119830",
+    "source": "workday",
+    "posted": "2026-12-18",
+    "level": "New Grad / Early Career",
+    "fit": "ChemE",
+    "first_seen": "2026-12-20"
+  },
+  {
     "id": "greenhouse:oklo:6239713004",
     "company": "Oklo",
     "category": "Batteries, Climate \u0026 Nuclear",
@@ -364,19 +377,6 @@
     "first_seen": "2026-12-18"
   },
   {
-    "id": "workday:globalfoundries:/job/USA---Vermont---Essex-Junction/US-Advanced-Manufacturing-Equipment-Engineering-Intern--Junior--Summer-2027-_JR-2604656",
-    "company": "GlobalFoundries",
-    "category": "Semiconductors \u0026 Electronics",
-    "title": "US Advanced Manufacturing Equipment Engineering Intern, Junior (Summer 2027)",
-    "location": "USA - Vermont - Essex Junction",
-    "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/US-Advanced-Manufacturing-Equipment-Engineering-Intern--Junior--Summer-2027-_JR-2604656",
-    "source": "workday",
-    "posted": "2026-12-17",
-    "level": "Internship",
-    "fit": "ChemE",
-    "first_seen": "2026-12-20"
-  },
-  {
     "id": "eightfold:jobs.infineon.com:563808972491923",
     "company": "Infineon Technologies",
     "category": "Semiconductors \u0026 Electronics",
@@ -403,6 +403,19 @@
     "first_seen": "2026-12-19"
   },
   {
+    "id": "eightfold:jobs.infineon.com:563808972436113",
+    "company": "Infineon Technologies",
+    "category": "Semiconductors \u0026 Electronics",
+    "title": "Internship - Product Engineer",
+    "location": "Samut Prakan",
+    "url": "https://jobs.infineon.com/careers/job/563808972436113",
+    "source": "eightfold",
+    "posted": "2026-12-17",
+    "level": "Internship",
+    "fit": "Engineering",
+    "first_seen": "2026-12-20"
+  },
+  {
     "id": "eightfold:jobs.infineon.com:563808972561915",
     "company": "Infineon Technologies",
     "category": "Semiconductors \u0026 Electronics",
@@ -426,19 +439,6 @@
     "posted": "2026-12-17",
     "level": "Internship",
     "fit": "ChemE",
-    "first_seen": "2026-12-19"
-  },
-  {
-    "id": "eightfold:jobs.infineon.com:563808972436111",
-    "company": "Infineon Technologies",
-    "category": "Semiconductors \u0026 Electronics",
-    "title": "Internship-Product Engineer",
-    "location": "Samut Prakan",
-    "url": "https://jobs.infineon.com/careers/job/563808972436111",
-    "source": "eightfold",
-    "posted": "2026-12-17",
-    "level": "Internship",
-    "fit": "Engineering",
     "first_seen": "2026-12-19"
   },
   {
@@ -533,6 +533,19 @@
     "first_seen": "2026-12-17"
   },
   {
+    "id": "successfactors:careers.skyworksinc.com:1451749200",
+    "company": "Skyworks Solutions",
+    "category": "Semiconductors \u0026 Electronics",
+    "title": "Product Engineering Summer/Fall Co-Op (June - Dec '27)",
+    "location": "Irvine, CA, United States",
+    "url": "https://careers.skyworksinc.com/job/Irvine-Product-Engineering-SummerFall-Co-Op-%28June-Dec-'27%29-CA-92617/1451749200/",
+    "source": "successfactors",
+    "posted": "2026-12-17",
+    "level": "Co-op",
+    "fit": "Engineering",
+    "first_seen": "2026-12-20"
+  },
+  {
     "id": "successfactors:careers.skyworksinc.com:1432089900",
     "company": "Skyworks Solutions",
     "category": "Semiconductors \u0026 Electronics",
@@ -598,17 +611,17 @@
     "first_seen": "2026-12-17"
   },
   {
-    "id": "workday:gevernova:/job/Richmond-USA/GE-Vernova-Steam-Service-Engineering-Co-op---Spring-2027_R5061867",
+    "id": "workday:gevernova:/job/Richmond-USA/GE-Vernova-Steam-Service-Engineering-Co-op---Spring-2027_R5061946-2",
     "company": "GE Vernova",
     "category": "Oil, Gas \u0026 Energy",
     "title": "GE Vernova Steam Service Engineering Co-op - Spring 2027",
     "location": "Richmond USA",
-    "url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Richmond-USA/GE-Vernova-Steam-Service-Engineering-Co-op---Spring-2027_R5061867",
+    "url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Richmond-USA/GE-Vernova-Steam-Service-Engineering-Co-op---Spring-2027_R5061946-2",
     "source": "workday",
     "posted": "2026-12-16",
     "level": "Co-op",
     "fit": "Engineering",
-    "first_seen": "2026-12-19"
+    "first_seen": "2026-12-20"
   },
   {
     "id": "workday:globalfoundries:/job/SGP---Woodlands/Advanced-Manufacturing-Engineering-Intern--Jul-Dec-2027-_JR-2603745",
@@ -752,19 +765,6 @@
     "level": "Co-op",
     "fit": "ChemE",
     "first_seen": "2026-12-16"
-  },
-  {
-    "id": "workday:globalfoundries:/job/USA---New-York---Malta/Advanced-Manufacturing-Equipment-Engineer--2027-New-College-Graduate-_JR-2604727",
-    "company": "GlobalFoundries",
-    "category": "Semiconductors \u0026 Electronics",
-    "title": "Advanced Manufacturing Equipment Engineer (2027 New College Graduate)",
-    "location": "USA - New York - Malta",
-    "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Advanced-Manufacturing-Equipment-Engineer--2027-New-College-Graduate-_JR-2604727",
-    "source": "workday",
-    "posted": "2026-12-15",
-    "level": "New Grad / Early Career",
-    "fit": "ChemE",
-    "first_seen": "2026-12-20"
   },
   {
     "id": "oracle:edbz.fa.us2.oraclecloud.com:25017537",
@@ -1079,12 +1079,12 @@
     "first_seen": "2026-12-12"
   },
   {
-    "id": "workday:asml:/job/Wilton-CT-USA/Internship---Manufacturing-Engineer_J-00360676",
+    "id": "workday:asml:/job/Wilton-CT-USA/Internship---Manufacturing-Engineer_J-00360678",
     "company": "ASML",
     "category": "Semiconductors \u0026 Electronics",
     "title": "Internship - Manufacturing Engineer",
     "location": "Wilton, CT, USA",
-    "url": "https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Wilton-CT-USA/Internship---Manufacturing-Engineer_J-00360676",
+    "url": "https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Wilton-CT-USA/Internship---Manufacturing-Engineer_J-00360678",
     "source": "workday",
     "posted": "2026-12-10",
     "level": "Internship",
@@ -1194,19 +1194,6 @@
     "level": "Co-op",
     "fit": "Engineering",
     "first_seen": "2026-11-22"
-  },
-  {
-    "id": "workday:analogdevices:/job/US-MA-Chelmsford-Alpha/Manufacturing-Test-Engineering-Intern_R269924",
-    "company": "Analog Devices",
-    "category": "Semiconductors \u0026 Electronics",
-    "title": "Manufacturing Test Engineering Intern",
-    "location": "US, MA, Chelmsford, Alpha",
-    "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Chelmsford-Alpha/Manufacturing-Test-Engineering-Intern_R269924",
-    "source": "workday",
-    "posted": "2026-12-09",
-    "level": "Internship",
-    "fit": "Engineering",
-    "first_seen": "2026-12-17"
   },
   {
     "id": "workday:amat:/job/TrevisoITA/Intern-Integration---Start-Up-Engineer--University-Student-_R2634014",
@@ -1324,19 +1311,6 @@
     "level": "New Grad / Early Career",
     "fit": "Engineering",
     "first_seen": "2026-12-18"
-  },
-  {
-    "id": "workday:onto:/job/Wilmington-MA-Jonspin/Systems-Engineer-1_R-6723",
-    "company": "Onto Innovation",
-    "category": "Semiconductors \u0026 Electronics",
-    "title": "Systems Engineer 1",
-    "location": "Wilmington-MA (Jonspin)",
-    "url": "https://onto.wd1.myworkdayjobs.com/ONTO_Careers/job/Wilmington-MA-Jonspin/Systems-Engineer-1_R-6723",
-    "source": "workday",
-    "posted": "2026-12-09",
-    "level": "New Grad / Early Career",
-    "fit": "Engineering",
-    "first_seen": "2026-12-20"
   },
   {
     "id": "workday:asml:/job/Wilton-CT-USA/Internship---Proto-Operations-Engineer_J-00359449",
@@ -1664,12 +1638,12 @@
     "first_seen": "2026-12-04"
   },
   {
-    "id": "workday:bloomenergy:/job/San-Jose-California/Controls-Engineering-Intern_JR-25629",
+    "id": "workday:bloomenergy:/job/San-Jose-California/Controls-Engineering-Intern_JR-25650",
     "company": "Bloom Energy",
     "category": "Batteries, Climate \u0026 Nuclear",
     "title": "Controls Engineering Intern",
     "location": "San Jose, California",
-    "url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Controls-Engineering-Intern_JR-25629",
+    "url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Controls-Engineering-Intern_JR-25650",
     "source": "workday",
     "posted": "2026-12-04",
     "level": "Internship",
@@ -1727,19 +1701,6 @@
     "level": "Internship",
     "fit": "Engineering",
     "first_seen": "2026-12-04"
-  },
-  {
-    "id": "workday:globalfoundries:/job/USA---New-York---Malta/Technology-Development-Engineer--Ultra-Low-Power--ULP--CMOS--2026-New-College-Graduate-_JR-2502492",
-    "company": "GlobalFoundries",
-    "category": "Semiconductors \u0026 Electronics",
-    "title": "Technology Development Engineer, Ultra-Low Power (ULP) CMOS (2026 New College Graduate)",
-    "location": "USA - New York - Malta",
-    "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Technology-Development-Engineer--Ultra-Low-Power--ULP--CMOS--2026-New-College-Graduate-_JR-2502492",
-    "source": "workday",
-    "posted": "2026-12-04",
-    "level": "New Grad / Early Career",
-    "fit": "Engineering",
-    "first_seen": "2026-12-20"
   },
   {
     "id": "eightfold:jobs.infineon.com:563808972068061",
@@ -1846,12 +1807,12 @@
     "first_seen": "2026-12-04"
   },
   {
-    "id": "workday:bloomenergy:/job/Newark-Delaware/Manufacturing-Engineering-Intern_JR-25788",
+    "id": "workday:bloomenergy:/job/Newark-Delaware/Manufacturing-Engineering-Intern_JR-25789",
     "company": "Bloom Energy",
     "category": "Batteries, Climate \u0026 Nuclear",
     "title": "Manufacturing Engineering Intern",
     "location": "Newark, Delaware",
-    "url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Newark-Delaware/Manufacturing-Engineering-Intern_JR-25788",
+    "url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Newark-Delaware/Manufacturing-Engineering-Intern_JR-25789",
     "source": "workday",
     "posted": "2026-12-03",
     "level": "Internship",
@@ -1870,19 +1831,6 @@
     "level": "New Grad / Early Career",
     "fit": "Engineering",
     "first_seen": "2026-12-12"
-  },
-  {
-    "id": "workday:globalfoundries:/job/USA---New-York---Malta/Silicon-Photonics-Process-Integration-Engineering-Intern--Summer-2027-_JR-2605135",
-    "company": "GlobalFoundries",
-    "category": "Semiconductors \u0026 Electronics",
-    "title": "Silicon Photonics Process Integration Engineering Intern (Summer 2027)",
-    "location": "USA - New York - Malta",
-    "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Silicon-Photonics-Process-Integration-Engineering-Intern--Summer-2027-_JR-2605135",
-    "source": "workday",
-    "posted": "2026-12-03",
-    "level": "Internship",
-    "fit": "ChemE",
-    "first_seen": "2026-12-17"
   },
   {
     "id": "workday:globalfoundries:/job/USA---Vermont---Essex-Junction/Electrical-Test-Engineer--Wafer-Test--2027-New-College-Graduate-_JR-2604747",
@@ -1935,19 +1883,6 @@
     "level": "Co-op",
     "fit": "Engineering",
     "first_seen": "2026-12-04"
-  },
-  {
-    "id": "workday:micron:/job/Manassas-VA----Fab-6/New-College-Grad---Equipment-Engineer_JR114819",
-    "company": "Micron",
-    "category": "Semiconductors \u0026 Electronics",
-    "title": "New College Grad - Equipment Engineer",
-    "location": "Manassas, VA - Fab 6",
-    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Manassas-VA----Fab-6/New-College-Grad---Equipment-Engineer_JR114819",
-    "source": "workday",
-    "posted": "2026-12-03",
-    "level": "New Grad / Early Career",
-    "fit": "ChemE",
-    "first_seen": "2026-12-20"
   },
   {
     "id": "successfactors:careers.skyworksinc.com:1447897100",
@@ -2119,19 +2054,6 @@
     "first_seen": "2026-12-02"
   },
   {
-    "id": "workday:globalfoundries:/job/USA---New-York---Malta/Equipment-Engineer--Single-Wafer-Diffusion--2026-New-College-Graduate-_JR-2606640",
-    "company": "GlobalFoundries",
-    "category": "Semiconductors \u0026 Electronics",
-    "title": "Equipment Engineer, Single Wafer Diffusion (2026 New College Graduate)",
-    "location": "USA - New York - Malta",
-    "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Equipment-Engineer--Single-Wafer-Diffusion--2026-New-College-Graduate-_JR-2606640",
-    "source": "workday",
-    "posted": "2026-12-01",
-    "level": "New Grad / Early Career",
-    "fit": "ChemE",
-    "first_seen": "2026-12-20"
-  },
-  {
     "id": "workday:iff:/job/Rockland-ME-USA/Engineering-Site-Intern_R22900-1",
     "company": "IFF",
     "category": "Chemicals \u0026 Materials",
@@ -2301,19 +2223,6 @@
     "first_seen": "2026-12-01"
   },
   {
-    "id": "workday:globalfoundries:/job/SGP---Woodlands/Associate-Engineer-Process-Engineering--CVD-_JR-2605644",
-    "company": "GlobalFoundries",
-    "category": "Semiconductors \u0026 Electronics",
-    "title": "Associate Engineer Process Engineering (CVD)",
-    "location": "SGP - Woodlands",
-    "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/SGP---Woodlands/Associate-Engineer-Process-Engineering--CVD-_JR-2605644",
-    "source": "workday",
-    "posted": "2026-11-30",
-    "level": "New Grad / Early Career",
-    "fit": "ChemE",
-    "first_seen": "2026-12-20"
-  },
-  {
     "id": "eightfold:jobs.infineon.com:563808972414360",
     "company": "Infineon Technologies",
     "category": "Semiconductors \u0026 Electronics",
@@ -2444,19 +2353,6 @@
     "first_seen": "2026-11-26"
   },
   {
-    "id": "successfactors:careers.skyworksinc.com:1444641100",
-    "company": "Skyworks Solutions",
-    "category": "Semiconductors \u0026 Electronics",
-    "title": "Characterization Engineering Intern",
-    "location": "Greensboro, United States",
-    "url": "https://careers.skyworksinc.com/job/Greensboro-Characterization-Engineering-Intern-NC-27409/1444641100/",
-    "source": "successfactors",
-    "posted": "2026-11-26",
-    "level": "Internship",
-    "fit": "Engineering",
-    "first_seen": "2026-12-20"
-  },
-  {
     "id": "successfactors:careers.skyworksinc.com:1444550000",
     "company": "Skyworks Solutions",
     "category": "Semiconductors \u0026 Electronics",
@@ -2483,12 +2379,12 @@
     "first_seen": "2026-11-22"
   },
   {
-    "id": "successfactors:careers.skyworksinc.com:1444661300",
+    "id": "successfactors:careers.skyworksinc.com:1444666000",
     "company": "Skyworks Solutions",
     "category": "Semiconductors \u0026 Electronics",
     "title": "Product Engineering Intern",
-    "location": "Greensboro, United States",
-    "url": "https://careers.skyworksinc.com/job/Greensboro-Product-Engineering-Intern-NC-27409/1444661300/",
+    "location": "Hillsboro, United States",
+    "url": "https://careers.skyworksinc.com/job/Hillsboro-Product-Engineering-Intern-IL-97124/1444666000/",
     "source": "successfactors",
     "posted": "2026-11-26",
     "level": "Internship",
@@ -2496,12 +2392,12 @@
     "first_seen": "2026-11-22"
   },
   {
-    "id": "successfactors:careers.skyworksinc.com:1444666000",
+    "id": "successfactors:careers.skyworksinc.com:1444661300",
     "company": "Skyworks Solutions",
     "category": "Semiconductors \u0026 Electronics",
     "title": "Product Engineering Intern",
-    "location": "Hillsboro, United States",
-    "url": "https://careers.skyworksinc.com/job/Hillsboro-Product-Engineering-Intern-IL-97124/1444666000/",
+    "location": "Greensboro, United States",
+    "url": "https://careers.skyworksinc.com/job/Greensboro-Product-Engineering-Intern-NC-27409/1444661300/",
     "source": "successfactors",
     "posted": "2026-11-26",
     "level": "Internship",
@@ -2518,19 +2414,6 @@
     "source": "successfactors",
     "posted": "2026-11-26",
     "level": "Co-op",
-    "fit": "Engineering",
-    "first_seen": "2026-12-20"
-  },
-  {
-    "id": "successfactors:careers.skyworksinc.com:1444545600",
-    "company": "Skyworks Solutions",
-    "category": "Semiconductors \u0026 Electronics",
-    "title": "Test Engineering Intern",
-    "location": "Greensboro, United States",
-    "url": "https://careers.skyworksinc.com/job/Greensboro-Test-Engineering-Intern-NC-27409/1444545600/",
-    "source": "successfactors",
-    "posted": "2026-11-26",
-    "level": "Internship",
     "fit": "Engineering",
     "first_seen": "2026-12-20"
   },
@@ -2561,19 +2444,6 @@
     "first_seen": "2026-12-18"
   },
   {
-    "id": "workday:globalfoundries:/job/USA---New-York---Malta/Photolithography-Track-Equipment-Engineer--2027-New-College-Graduate-_JR-2606514",
-    "company": "GlobalFoundries",
-    "category": "Semiconductors \u0026 Electronics",
-    "title": "Photolithography Track Equipment Engineer (2026 New College Graduate)",
-    "location": "USA - New York - Malta",
-    "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Photolithography-Track-Equipment-Engineer--2027-New-College-Graduate-_JR-2606514",
-    "source": "workday",
-    "posted": "2026-11-25",
-    "level": "New Grad / Early Career",
-    "fit": "ChemE",
-    "first_seen": "2026-12-20"
-  },
-  {
     "id": "successfactors:careers.skyworksinc.com:1444266500",
     "company": "Skyworks Solutions",
     "category": "Semiconductors \u0026 Electronics",
@@ -2598,6 +2468,19 @@
     "level": "Internship",
     "fit": "ChemE",
     "first_seen": "2026-11-22"
+  },
+  {
+    "id": "successfactors:careers.skyworksinc.com:1444327600",
+    "company": "Skyworks Solutions",
+    "category": "Semiconductors \u0026 Electronics",
+    "title": "Characterization Engineering Intern",
+    "location": "Greensboro, United States",
+    "url": "https://careers.skyworksinc.com/job/Greensboro-Characterization-Engineering-Intern-NC-27409/1444327600/",
+    "source": "successfactors",
+    "posted": "2026-11-25",
+    "level": "Internship",
+    "fit": "Engineering",
+    "first_seen": "2026-12-20"
   },
   {
     "id": "successfactors:careers.skyworksinc.com:1434277600",
@@ -2652,12 +2535,12 @@
     "first_seen": "2026-11-22"
   },
   {
-    "id": "successfactors:careers.skyworksinc.com:1444219500",
+    "id": "successfactors:careers.skyworksinc.com:1444236100",
     "company": "Skyworks Solutions",
     "category": "Semiconductors \u0026 Electronics",
     "title": "Process Engineering Intern",
     "location": "Richardson, United States",
-    "url": "https://careers.skyworksinc.com/job/Richardson-Process-Engineering-Intern-TX-75080/1444219500/",
+    "url": "https://careers.skyworksinc.com/job/Richardson-Process-Engineering-Intern-TX-75080/1444236100/",
     "source": "successfactors",
     "posted": "2026-11-25",
     "level": "Internship",
@@ -2689,6 +2572,19 @@
     "level": "Internship",
     "fit": "Engineering",
     "first_seen": "2026-11-22"
+  },
+  {
+    "id": "successfactors:careers.skyworksinc.com:1444325300",
+    "company": "Skyworks Solutions",
+    "category": "Semiconductors \u0026 Electronics",
+    "title": "Test Engineering Intern",
+    "location": "Greensboro, United States",
+    "url": "https://careers.skyworksinc.com/job/Greensboro-Test-Engineering-Intern-NC-27409/1444325300/",
+    "source": "successfactors",
+    "posted": "2026-11-25",
+    "level": "Internship",
+    "fit": "Engineering",
+    "first_seen": "2026-12-20"
   },
   {
     "id": "successfactors:careers.skyworksinc.com:1444081600",
@@ -2951,19 +2847,6 @@
     "first_seen": "2026-12-16"
   },
   {
-    "id": "workday:analogdevices:/job/US-CA-San-Jose-Rio-Robles/Robot-Learning-Engineer-Intern_R269543",
-    "company": "Analog Devices",
-    "category": "Semiconductors \u0026 Electronics",
-    "title": "Robot Learning Engineer Intern",
-    "location": "US, CA, San Jose, Rio Robles",
-    "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/Robot-Learning-Engineer-Intern_R269543",
-    "source": "workday",
-    "posted": "2026-11-23",
-    "level": "Internship",
-    "fit": "Engineering",
-    "first_seen": "2026-12-17"
-  },
-  {
     "id": "successfactors:jobs.cargill.com:1368204357",
     "company": "Cargill",
     "category": "Chemicals \u0026 Materials",
@@ -3094,19 +2977,6 @@
     "first_seen": "2026-11-22"
   },
   {
-    "id": "successfactors:careers.skyworksinc.com:1453124300",
-    "company": "Skyworks Solutions",
-    "category": "Semiconductors \u0026 Electronics",
-    "title": "Product Engineering Summer/Fall Co-Op (June-Dec'27)",
-    "location": "Irvine, CA, United States",
-    "url": "https://careers.skyworksinc.com/job/Irvine-Product-Engineering-SummerFall-Co-Op-%28June-Dec'27%29-CA-92617/1453124300/",
-    "source": "successfactors",
-    "posted": "2026-11-23",
-    "level": "Co-op",
-    "fit": "Engineering",
-    "first_seen": "2026-12-20"
-  },
-  {
     "id": "successfactors:careers.skyworksinc.com:1424368500",
     "company": "Skyworks Solutions",
     "category": "Semiconductors \u0026 Electronics",
@@ -3144,19 +3014,6 @@
     "level": "Internship",
     "fit": "Engineering",
     "first_seen": "2026-11-19"
-  },
-  {
-    "id": "workday:globalfoundries:/job/USA---Vermont---Essex-Junction/Contamination-Free-Manufacturing--CFM--Intern--Summer-2027-_JR-2604644",
-    "company": "GlobalFoundries",
-    "category": "Semiconductors \u0026 Electronics",
-    "title": "Contamination Free Manufacturing (CFM) Intern (Summer 2027)",
-    "location": "USA - Vermont - Essex Junction",
-    "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/Contamination-Free-Manufacturing--CFM--Intern--Summer-2027-_JR-2604644",
-    "source": "workday",
-    "posted": "2026-11-20",
-    "level": "Internship",
-    "fit": "Engineering",
-    "first_seen": "2026-12-17"
   },
   {
     "id": "workday:globalfoundries:/job/USA---New-York---Malta/Device-Engineering-Intern--Silicon-Photonics--Summer-2027-_JR-2604263",
